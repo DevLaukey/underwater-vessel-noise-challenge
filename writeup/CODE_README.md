@@ -1,6 +1,6 @@
 # Code for the research write-up
 
-Author: Laukey (Zindi). This package reproduces the analysis, tables, figures and maps of the write-up.
+Author: Victor Mwaura (Zindi username: Laukey). Repository: https://github.com/DevLaukey/underwater-vessel-noise-challenge. This package reproduces the analysis, tables, figures and maps of the write-up.
 
 ## Inputs to add
 1. Put the challenge folder South_African_Real_Acoustics in the package root. The challenge data are not redistributed here.

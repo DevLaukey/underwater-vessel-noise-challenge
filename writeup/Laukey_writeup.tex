@@ -6,49 +6,50 @@
 \setlength{\paperwidth}{21cm}\setlength{\paperheight}{29.7cm}
 \setlength{\hoffset}{-1in}\setlength{\voffset}{-1in}
 \setlength{\oddsidemargin}{2.9cm}\setlength{\textwidth}{15.2cm}
-\setlength{\topmargin}{2.2cm}\setlength{\headheight}{0pt}\setlength{\headsep}{0pt}
-\setlength{\textheight}{24.6cm}\setlength{\footskip}{1cm}
+\setlength{\topmargin}{2.0cm}\setlength{\headheight}{0pt}\setlength{\headsep}{0pt}
+\setlength{\textheight}{25.2cm}\setlength{\footskip}{1cm}
 \newcommand{\toprule}{\hline}\newcommand{\midrule}{\hline}\newcommand{\bottomrule}{\hline}
 \makeatletter
 \long\def\@makecaption#1#2{\vskip 5pt{\small\textbf{#1.} #2\par}\vskip 4pt}
 \def\@listi{\leftmargin\leftmargini\topsep 2pt\parsep 0pt\itemsep 1pt}\let\@listI\@listi
 \makeatother
+\widowpenalty=10000\clubpenalty=10000
 \setlength{\parskip}{3pt}\setlength{\parindent}{0pt}
 \renewcommand{\floatpagefraction}{.85}\renewcommand{\topfraction}{.9}\renewcommand{\textfraction}{.07}
 \title{\vspace{-1.5cm}\bfseries\Large Estimating Vessel-Passage Energy in South African Underwater Sound: Tests on Held-Out Stations, Controls and Limits}
-\author{Laukey (Zindi username)}
+\author{Victor Mwaura\\{\normalsize Zindi username: Laukey}\\{\normalsize Code: \url{https://github.com/DevLaukey/underwater-vessel-noise-challenge}}}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \vspace{-.6cm}
 \begin{abstract}\noindent
-I estimate the share of underwater sound energy added by a vessel passage in 15-minute windows of 25 frequency bands. The released South African data have no vessel labels, so I add VTUAD vessel recordings to real background windows and train a compact convolutional network on the known share. I test the network at ten South African stations. The model for each station saw no background from its station group and no vessel used in its test mixtures. Mean RMSE across stations is 0.134 (95\,\% interval 0.124 to 0.144), against 0.276 for energy above the window floor, 0.329 for received level and 0.334 for a constant. The network beats all three baselines at every station. The controls show clear limits. The network underestimates strong additions. Wind-like noise at 10\,dB above the background raises the mean index to 0.40, against 0.51 for vessel recordings. On 41,840 unaltered windows, 0.6\,\% exceed an index of 0.2. I report these windows as passage-like sound and make no claim of confirmed vessels.
+I estimate the share of underwater sound energy added by a vessel passage in 15-minute windows of 25 frequency bands. The released South African data have no vessel labels, so I add VTUAD vessel recordings to real background windows and train a compact convolutional network on the known share. For each of ten South African stations, I test a model trained without backgrounds from its station group and without the vessels in its test mixtures. Mean RMSE across stations is 0.134 (95\,\% interval 0.124 to 0.144), against 0.276 for energy above the window floor, 0.329 for received level and 0.334 for a constant. The network beats all three baselines at every station, but underestimates strong additions. Wind-like noise also fools the network: at 10\,dB above the background, such noise raises the mean index to 0.40, against 0.51 for vessel recordings. On 41,840 unaltered windows, 0.6\,\% exceed an index of 0.2. I have no confirmed vessels to check these windows against, so I call them passage-like sound.
 \end{abstract}
 
 \section{Question and data}
-The challenge target is the energy of an added vessel-passage reference divided by the total energy of the window. I ask two questions. How well does a model recover this share at a South African station absent from its training? What does the same model report on unaltered South African recordings, and how far should you trust the answer?
+The challenge target is the energy of an added vessel-passage reference divided by the total energy of the window. I first measure how well a model recovers this share at a South African station absent from its training. I then run the same model on unaltered South African recordings and ask how far you should trust the answer.
 
-\textbf{South African data.} The release holds 1,715,779 records from ten stations, mostly one minute long, with no vessel labels. I screen out short minutes, invalid, constant or repeated rows, and recorder start-up minutes. I then cut 15-minute windows with at most three missing minutes and keep at most 4,000 windows per station and recorder pair. The result is 41,840 windows from 2015 to 2025. These windows are unlabelled. A low index does not confirm a vessel-free window.
+\textbf{South African data.} The release holds 1,715,779 records from ten stations, mostly one minute long, with no vessel labels. I screen out short minutes, invalid, constant or repeated rows, and recorder start-up minutes. From the rest I cut 15-minute windows with at most three missing minutes, up to 4,000 per station and recorder pair. This leaves 41,840 windows from 2015 to 2025. Because the windows are unlabelled, a low index does not confirm a vessel-free window.
 
 \textbf{External data.} VTUAD v1.3.2 \cite{vtuad} supplies 509 vessel-folder and 16 background-folder recordings from the Strait of Georgia, Canada. The conversion to band power follows the challenge starter notebook. No AIS data enter the analysis.
 
 \section{Method}
 \textbf{Training mixtures.} With background energy $B$, uncounted energy $U$ and passage energy $V$ in minute $t$ and band $f$, the target is
 \[ y=\frac{\sum_{t,f}V_{tf}}{\sum_{t,f}\left(B_{tf}+U_{tf}+V_{tf}\right)} \]
-over observed cells. Excerpts of a vessel recording receive a random position, channel and level. Part of the mixtures also receive an uncounted excerpt from a VTUAD background-folder recording. The challenge data page states the same condition for the test: other acoustic activity is sometimes present. The training pool holds 840,000 mixtures from two fixed variants and 129 further settings.
+over observed cells. Excerpts of a vessel recording receive a random position, channel and level. Some mixtures also receive an excerpt from a VTUAD background-folder recording, which does not count towards the target. I include these because the challenge data page says other acoustic activity is sometimes present in the test. The training pool holds 840,000 mixtures from two fixed variants and 129 further settings.
 
-\textbf{Network.} The input has four maps: level relative to the window mean, a mask of observed minutes, and two maps of energy above the window's own floor (20th percentile per band). Four convolution layers with width 96 to 192 feed a small dense head, for 859,746 parameters. The absolute level enters as one number. The output is the predicted share, called the \emph{index} below. My leaderboard entries average six networks of this family with a small LightGBM weight. This paper studies one member, so you are able to trace each result to one model.
+\textbf{Network.} The input has four maps: level relative to the window mean, a mask of observed minutes, and two maps of energy above the window's own floor (20th percentile per band). Four convolution layers with width 96 to 192 feed a small dense head, for 859,746 parameters in total. The absolute level enters as one number. I call the predicted share the \emph{index}. My leaderboard entries average six networks of this family with a small LightGBM weight. Here I study one member, so you are able to trace each result to one model.
 
-\textbf{Held-out stations.} Five models cover five station groups: Richards Bay, St Croix, Saldanha Bay, Bird Island with Durban, and the remaining five stations. Model $k$ trains on 537,600 mixtures without backgrounds from group $k$ and without vessels from VTUAD hull group $k$. All results on real data use the model which never saw the station. Two couplings remain. Four recorders served stations in different groups, for example one at both Bird Island and St Croix. Richards Bay shares no recorder. Earlier rounds used the same groups, Richards Bay above all, to choose the network and training ranges.
+\textbf{Held-out stations.} Five models cover five station groups: Richards Bay, St Croix, Saldanha Bay, Bird Island with Durban, and the remaining five stations. Model $k$ trains on 537,600 mixtures without backgrounds from group $k$ and without vessels from VTUAD hull group $k$. Every result on real data uses the model which never saw the station. The separation is incomplete in two ways. Four recorders served stations in different groups, for example one at both Bird Island and St Croix, although Richards Bay shares no recorder. I also used the same groups in earlier rounds, Richards Bay above all, to choose the network and training ranges.
 
-\textbf{Baselines.} The first is a constant. The second is received level. The third is the energy share above the 25th percentile of each band over the window. Isotonic regression on the other station groups calibrates the last two, so they receive the same label information as the network.
+\textbf{Baselines.} I compare the network with a constant, with received level, and with the energy share above the 25th percentile of each band over the window. Isotonic regression on the other station groups calibrates the last two, so they receive the same label information as the network.
 
-\textbf{Uncertainty.} Windows from one day depend on each other. Station intervals resample recording days. Intervals for the mean across stations resample the ten stations.
+\textbf{Uncertainty.} Windows from one day depend on each other, so the station intervals resample whole recording days. Intervals for the mean across stations resample the ten stations.
 
-I wrote the evaluation plan before computing any reported result. The plan and its two amendments are in the code package.
+I wrote the evaluation plan before computing any reported result. The code package includes the plan and its two amendments.
 
 \section{Recovery of known additions at held-out stations}
-I draw 2,000 real windows per station, with replacement, and add passages from held-out vessels. Each window keeps its own missing minutes. An addition is present in 60\,\% of cases, with an added-to-background ratio from $-15$ to 20\,dB. Uncounted excerpts enter half of the windows.
+I draw 2,000 real windows per station, with replacement, and add passages from held-out vessels. Each window keeps its own missing minutes. An addition is present in 60\,\% of cases, with an added-to-background ratio from $-15$ to 20\,dB, and half of the windows receive an uncounted excerpt.
 
 \begin{table}[b]
 \centering\small
@@ -75,7 +76,7 @@ Mean & 0.334 & 0.329 & 0.276 & \textbf{0.134} [0.124, 0.144] & 0.94 & & & 0.4 [0
 \end{tabular}
 \end{table}
 
-The network has the lowest error at every station (Table~\ref{tab}, Figure~\ref{rec}a). The gain over the floor baseline has a 95\,\% interval above zero at all ten stations. The area under the ROC curve for presence of an addition is 0.94, against 0.69 for the raw floor share. St Francis is the hardest station, with RMSE 0.168. St Francis, Cape Recife and Riy Banks have no complete 15-minute window, so the training pool never includes their type of gap. All three have above-average error.
+The network has the lowest error at every station (Table~\ref{tab}, Figure~\ref{rec}a). Its gain over the floor baseline has a 95\,\% interval above zero at all ten. For presence of an addition, the area under the ROC curve is 0.94, against 0.69 for the raw floor share. St Francis is the hardest station, with RMSE 0.168. Like Cape Recife and Riy Banks, St Francis has no complete 15-minute window, so the training pool never includes this type of gap. All three stations have above-average error.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\textwidth]{figures/recovery.pdf}
@@ -83,26 +84,26 @@ The network has the lowest error at every station (Table~\ref{tab}, Figure~\ref{
 \label{rec}
 \end{figure}
 
-\textbf{Where the network fails.} Error grows with the strength of the addition (Figure~\ref{rec}b). Below $-5$\,dB the RMSE stays under 0.07. Above 10\,dB the RMSE is 0.25 and the mean bias is $-0.15$. For a true share between 0.2 and 0.4, the index passes 0.2 in 63\,\% of cases. Treat a high index as a lower estimate of the added share.
+Error grows with the strength of the addition (Figure~\ref{rec}b). Below $-5$\,dB the RMSE stays under 0.07. Above 10\,dB the RMSE reaches 0.25 with a mean bias of $-0.15$, so treat a high index as a lower estimate of the added share. When the true share lies between 0.2 and 0.4, the index passes 0.2 in 63\,\% of cases.
 
-\textbf{Missing minutes.} Removing 1, 3, 5 and 8 further minutes raises the RMSE from 0.134 to 0.141, 0.160, 0.180 and 0.230.
+Gaps also cost accuracy. Removing 1, 3, 5 and 8 further minutes raises the RMSE from 0.134 to 0.141, 0.160, 0.180 and 0.230.
 
-\textbf{Interval for one window.} I bin absolute residuals by predicted share on the other stations and use their 90\,\% quantile. Coverage is 90\,\% on average and ranges from 87\,\% to 93\,\% by station. The half-width is 0.02 for an index below 0.02, and 0.41 for an index between 0.35 and 0.5. Mid-range values for one window carry little information.
+To give an interval for one window, I bin absolute residuals by predicted share on the other stations and take their 90\,\% quantile. Coverage is 90\,\% on average and ranges from 87\,\% to 93\,\% by station. The half-width is 0.02 for an index below 0.02, but 0.41 for an index between 0.35 and 0.5. A single mid-range value therefore tells you little.
 
 \section{What drives the index}
 \begin{figure}[t]
 \centering\includegraphics[width=\textwidth]{figures/controls.pdf}
-\caption{Controls. (a) Mean index after adding equal-energy sound from four sources to the same real windows. The dashed line is the added share for vessel recordings. The network saw the VTUAD background recordings in training. The network never saw the other-station and wind-like sources as additions. (b) Change of the mean index after one band group is set to its window floor.}
+\caption{Controls. (a) Mean index after adding equal-energy sound from four sources to the same real windows. The dashed line is the added share for vessel recordings. In training, the network saw the VTUAD background recordings but never the other-station or wind-like sources as additions. (b) Change of the mean index after one band group is set to its window floor.}
 \label{ctl}
 \end{figure}
 
-\textbf{Change over time.} I remove level changes between minutes from the unaltered windows with an index above 0.2 and keep each minute's spectrum. Their mean index, averaged over the seven stations with such windows, falls from 0.33 to 0.06. The fall occurs at all seven stations. The network needs a rise above the background. A vessel with steady sound through the full window will receive a low index.
+The index depends on change over time. I take the unaltered windows with an index above 0.2, remove level changes between minutes, and keep each minute's spectrum. Averaged over the seven stations with such windows, the mean index falls from 0.33 to 0.06, with a fall at all seven. A vessel with steady sound through the full window will therefore receive a low index.
 
-\textbf{Order and spectrum.} Shuffling the minutes raises the same mean from 0.33 to 0.44. Giving every minute the window's mean spectrum raises the index to 0.40. Both edits leave the rise in place. The index therefore does not prove a vessel-like spectrum or a smooth approach and departure.
+Minute order and spectral detail matter less. Shuffling the minutes raises the same mean from 0.33 to 0.44, and giving every minute the window's mean spectrum raises the index to 0.40. A high index is therefore no proof of a vessel-like spectrum or of a smooth approach and departure.
 
-\textbf{Bands.} Flattening any group above 126\,Hz removes most of the index on high-index windows (Figure~\ref{ctl}b). The largest effect on known additions comes from 2 to 7.9\,kHz. The network responds to a joint rise over a wide band. Distant ships with energy mostly below 100\,Hz are a likely blind spot.
+Flattening any band group above 126\,Hz removes most of the index on high-index windows (Figure~\ref{ctl}b). On known additions, the group from 2 to 7.9\,kHz has the largest effect. The network responds to a joint rise over a wide band, and will likely miss distant ships with energy mostly below 100\,Hz.
 
-\textbf{Other sources.} This control gives the main warning (Figure~\ref{ctl}a). At 10\,dB, held-out vessel recordings raise the mean index to 0.51. VTUAD background recordings reach only 0.02, but the network saw those 16 recordings in training. Sound from another South African station reaches 0.23, and wind-like noise reaches 0.40. The other-station sound has no labels and will sometimes hold vessels. The wind-like noise holds none. A rising wind, rain or another broadband source is therefore able to produce a high index.
+Other sources also raise the index (Figure~\ref{ctl}a). At 10\,dB, held-out vessel recordings raise the mean index to 0.51 and wind-like noise raises the mean to 0.40. The noise contains no vessel, so a rising wind, rain or another broadband source is able to produce a high index. Sound from another South African station reaches 0.23, but these recordings have no labels and will sometimes hold vessels. VTUAD background recordings reach only 0.02. The network saw those 16 recordings in training, so this low value is weak evidence.
 
 \section{Unaltered South African recordings}
 \begin{figure}[t]
@@ -111,11 +112,11 @@ The network has the lowest error at every station (Table~\ref{tab}, Figure~\ref{
 \label{case}
 \end{figure}
 
-The median index is 0.002 or lower at every station. In total, 238 of 41,840 windows (0.6\,\%) exceed 0.2. The equal-weight mean over stations is 0.4\,\% (0.1 to 0.8). St Francis has the highest rate at 1.5\,\% (1.0 to 2.0), followed by Cape Recife at 1.1\,\% (0.2 to 2.2) and Richards Bay at 1.1\,\% (0.8 to 1.3). Riy Banks, Fish Hoek and Sea Point have none, from 14, 5 and 3 recording days.
+The median index is 0.002 or lower at every station, and 238 of 41,840 windows (0.6\,\%) exceed 0.2. The equal-weight mean over stations is 0.4\,\% (0.1 to 0.8). St Francis has the highest rate at 1.5\,\% (1.0 to 2.0), followed by Cape Recife at 1.1\,\% (0.2 to 2.2) and Richards Bay at 1.1\,\% (0.8 to 1.3). Riy Banks, Fish Hoek and Sea Point have none, from 14, 5 and 3 recording days.
 
-The index is not a copy of loudness. The rank correlation with received level within a recorder ranges from $-0.35$ to 0.06 by station. The correlation with the floor baseline ranges from $-0.24$ to 0.29.
+The index does not follow loudness closely. Its rank correlation with received level within a recorder ranges from $-0.35$ to 0.06 by station, and with the floor baseline from $-0.24$ to 0.29.
 
-Figure~\ref{case} links signals to outputs. The Richards Bay window of 31 March 2019 shows a rise and fall over several minutes from about 100\,Hz upward and receives an index of 0.21. The St Francis case shows short bursts in two frequency ranges and receives 0.24. Short repeated bursts fit several sources, so a reviewer needs audio to name the source. The bottom row shows the failure side. The Richards Bay window of 16 February 2018 is 47\,dB above the recorder's 10th percentile, but the sound is steady and the index is zero. At St Croix and Saldanha Bay, abrupt rises across all bands give a floor share near 1 and an index of zero. These patterns resemble handling, flow or recorder effects more than a passage, but no field note confirms the cause.
+In Figure~\ref{case}, the Richards Bay window of 31 March 2019 rises and falls over several minutes from about 100\,Hz upward and receives an index of 0.21. The St Francis case receives 0.24 for short bursts in two frequency ranges. Several sources produce such bursts, so a reviewer needs audio to name this one. The bottom row holds loud windows with an index of zero. At Richards Bay, the window of 16 February 2018 is 47\,dB above the recorder's 10th percentile, but the sound is steady. At St Croix and Saldanha Bay, abrupt rises across all bands give a floor share near 1. These two look more like handling, flow or recorder effects than a passage, but I have no field note to confirm the cause.
 
 \section{Pressure maps}
 \begin{figure}[t]
@@ -129,27 +130,23 @@ Figure~\ref{case} links signals to outputs. The Richards Bay window of 31 March 
 \label{mon}
 \end{figure}
 
-Figures~\ref{map} and \ref{mon} separate total sound from inferred passage-like activity. The recorders have no verified calibration, so I show level relative to each recorder's own 10th percentile and not in pressure units. I do not interpolate between stations. Ten points along a long coast, recorded in different years, do not support a continuous surface.
+Figures~\ref{map} and \ref{mon} show total sound and inferred passage-like activity separately. The recorders have no verified calibration, so I show level relative to each recorder's own 10th percentile instead of pressure units. I do not interpolate between stations, because ten points from different years along a long coast do not support a continuous surface.
 
-The two maps differ. Durban has the highest relative level (11.5\,dB) and an activity rate of only 0.2\,\%. St Francis has a lower relative level (8.6\,dB) and the highest rate. Loud sound and passage-like sound are therefore separate quantities in these data.
+The loudest station is not the most active. Durban has the highest relative level (11.5\,dB) and an activity rate of only 0.2\,\%, while St Francis has a lower relative level (8.6\,dB) and the highest rate.
 
-At Richards Bay the rate changes with time. October 2019 reaches 8.0\,\% from 50 windows on 5 days, and December 2018 reaches 5.3\,\% from 151 windows on 15 days. The three Richards Bay recorders also differ: 1.8\,\%, 1.0\,\% and 0.4\,\% in order of deployment. Recorder response, position and season change together, so I do not read this fall as a fall in vessel traffic.
+At Richards Bay the rate changes with time. October 2019 reaches 8.0\,\% from 50 windows on 5 days, and December 2018 reaches 5.3\,\% from 151 windows on 15 days. The three Richards Bay recorders also differ, with rates of 1.8\,\%, 1.0\,\% and 0.4\,\% in order of deployment. Recorder response, position and season change together, so I do not read this fall as a fall in vessel traffic.
 
 \section{Limits and next evidence}
-\begin{itemize}
-\item \textbf{No confirmed vessels.} The known additions use Canadian recordings. Good recovery of these additions does not establish accuracy on natural South African passages.
-\item \textbf{Added energy is not ship-only energy.} VTUAD excerpts include ambient sound from their own site.
-\item \textbf{Broadband weather.} The wind-like control shows a real risk of false responses. Wind and rain records at the stations will allow a direct test.
-\item \textbf{Steady and low-frequency sound.} The network misses steady sound and gains little from bands below 100\,Hz on known additions.
-\item \textbf{Short records.} Sea Point has 3 days and Fish Hoek has 5. Their rates describe those days only.
-\item \textbf{Vessel number and size.} I make no estimate of either.
-\end{itemize}
-Three additions will test the index directly: audio for the 238 high-index windows, AIS tracks with a verified clock, and port records for Richards Bay. Training with wind and rain recordings as uncounted sound is the first model change to test.
+The main gap is the lack of confirmed vessels. My known additions use Canadian recordings, and good recovery of these does not establish accuracy on natural South African passages. VTUAD excerpts also include ambient sound from their own site, so the added energy is more than ship energy alone.
+
+The network misses steady sound, gains little from bands below 100\,Hz on known additions, and responds to wind-like noise. Wind and rain records at the stations will allow a direct test of the last problem. Sea Point has 3 recording days and Fish Hoek has 5, so their rates describe those days only. I make no estimate of vessel number or size.
+
+To test the index directly, I need audio for the 238 high-index windows, AIS tracks with a verified clock, and port records for Richards Bay. The first model change to test is training with wind and rain recordings as uncounted sound.
 
 \section{Reproducibility, cost and disclosure}
-The code package holds the five models, the evaluation and figure scripts, the saved tables, the plan and the run steps. One model trains in about 15 minutes on an RTX 2070 laptop GPU. The network needs 0.3 seconds on this GPU for 1,500 windows. The global seed is 20261017. GPU training is not bit-exact, so use the saved weights to repeat these results.
+The code is at \url{https://github.com/DevLaukey/underwater-vessel-noise-challenge}. The submitted package holds the five models, the evaluation and figure scripts, the saved tables, the plan and the run steps. One model trains in about 15 minutes on an RTX 2070 laptop GPU, which then scores 1,500 windows in 0.3 seconds. The global seed is 20261017. GPU training is not bit-exact, so use the saved weights to repeat these results.
 
-Claude Code, an AI coding assistant by Anthropic, helped write the code, run the analysis and draft this text. The analysis runs without the assistant.
+\interlinepenalty=10000 Claude Code, an AI coding assistant by Anthropic, helped write the code, run the analysis and draft this text. The analysis runs without the assistant.
 
 \begin{thebibliography}{9}\small
 \bibitem{vtuad} H. Yuan, W. Wang, T. Li, G. Chen, L. Zeng, S. Liu. VTUAD: An AIS-Auto-Labeled Vessel-Type Underwater Acoustic Dataset Reconstructed from Ocean Networks Canada Archives, v1.3.2. Zenodo. \url{https://doi.org/10.5281/zenodo.23037895}. CC BY 4.0. Upstream data: Ocean Networks Canada, \url{https://doi.org/10.17616/R3RW43}.

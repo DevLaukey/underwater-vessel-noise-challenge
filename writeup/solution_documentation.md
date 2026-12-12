@@ -1,6 +1,8 @@
 # Solution documentation: Underwater Vessel Noise Challenge
 
-Zindi username: Laukey
+Author: Victor Mwaura (Zindi username: Laukey)
+
+Code repository: https://github.com/DevLaukey/underwater-vessel-noise-challenge
 
 ## 1. What the solution does
 

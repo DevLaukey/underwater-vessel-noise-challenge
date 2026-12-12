@@ -87,7 +87,7 @@ def maps():
     T = T.merge(st[["site_id", "latitude_candidate", "longitude_candidate"]], on="site_id")
     fig, ax = plt.subplots(2, 2, figsize=(6.3, 3.6), gridspec_kw={"width_ratios": [1.35, 1], "hspace": .3, "wspace": .24})
     wide = {1: (-58, 2), 2: (-42, 2), 9: (-12, -13), 10: (-46, -4), 13: (6, 1)}
-    near = {3: (-10, -17), 4: (-8, 8), 5: (-50, 6), 6: (7, -8), 7: (-28, -13)}
+    near = {3: (-4, -17), 4: (-8, 8), 5: (-48, 6), 6: (7, -8), 7: (-26, -13)}
     for r, (col, lab, sc, tit) in enumerate([
             ("level_rel_median", "median level\n(dB above recorder P10)", 1, "Acoustic pressure proxy: all sound"),
             ("frac_gt_02", "windows with\nindex > 0.2 (%)", 100, "Inferred passage-like activity")]):
