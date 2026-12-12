@@ -1,0 +1,8 @@
+{
+ "n": 18133.0,
+ "auc_model": 0.9523,
+ "auc_margin": 0.7457,
+ "wauc_model": 0.9727,
+ "wauc_margin": 0.8039,
+ "wrmse_frac": 0.2087
+}

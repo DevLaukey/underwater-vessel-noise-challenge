@@ -1,0 +1,27 @@
+{
+ "types": [
+  "pilotvessel",
+  "tanker",
+  "dredger",
+  "sailing",
+  "rescue"
+ ],
+ "n_events": 866,
+ "new_entries": 1800,
+ "strict_rms_q": [
+  0.325,
+  0.421,
+  0.613,
+  0.885
+ ],
+ "combined_rms_q": [
+  0.325,
+  0.42,
+  0.613,
+  0.885
+ ],
+ "n_new_better_by_40pct": 0,
+ "n_new_lt_0_2": 0,
+ "n_strict_lt_0_2": 14,
+ "examples": []
+}

@@ -1,0 +1,23 @@
+ready m11
+ready m11_alt
+ready test
+m11 acoustic   -> m11          rmse 0.1435 bias -0.015
+m11 acoustic   -> m11_alt      rmse 0.2272 bias -0.077
+validate_on      m11  m11_alt   worst    mean
+candidate                                    
+m11 acoustic  0.1435   0.2272  0.2272  0.1853
+m11 +matcher   -> m11          rmse 0.1000 bias -0.008
+m11 +matcher   -> m11_alt      rmse 0.1406 bias -0.040
+validate_on   m11  m11_alt   worst    mean
+candidate                                 
+m11 +matcher  0.1   0.1406  0.1406  0.1203
+m11+alt +matcher -> m11          rmse 0.0975 bias +0.008
+m11+alt +matcher -> m11_alt      rmse 0.1213 bias -0.015
+validate_on          m11  m11_alt   worst    mean
+candidate                                        
+m11+alt +matcher  0.0975   0.1213  0.1213  0.1094
+validate_on          m11  m11_alt   worst    mean
+candidate                                        
+m11+alt +matcher  0.0975   0.1213  0.1213  0.1094
+m11 +matcher      0.1000   0.1406  0.1406  0.1203
+m11 acoustic      0.1435   0.2272  0.2272  0.1853

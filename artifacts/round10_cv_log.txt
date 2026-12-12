@@ -1,0 +1,22 @@
+m3 (no distractors) -> m10_dist100  rmse 0.3376 bias +0.214
+m3 (no distractors) -> m10_dist50   rmse 0.2477 bias +0.112
+m3 (no distractors) -> m3_base      rmse 0.0625 bias +0.001
+dist100        -> m10_dist100  rmse 0.1956 bias -0.015
+dist100        -> m10_dist50   rmse 0.2046 bias -0.073
+dist100        -> m3_base      rmse 0.2128 bias -0.134
+dist50         -> m10_dist100  rmse 0.2100 bias +0.035
+dist50         -> m10_dist50   rmse 0.1720 bias -0.010
+dist50         -> m3_base      rmse 0.1246 bias -0.057
+dist100+dist50 -> m10_dist100  rmse 0.1933 bias +0.012
+dist100+dist50 -> m10_dist50   rmse 0.1736 bias -0.033
+dist100+dist50 -> m3_base      rmse 0.1514 bias -0.082
+dist100+dist50+m3 -> m10_dist100  rmse 0.2085 bias +0.050
+dist100+dist50+m3 -> m10_dist50   rmse 0.1654 bias +0.006
+dist100+dist50+m3 -> m3_base      rmse 0.1061 bias -0.042
+validate_on          m10_dist100  m10_dist50  m3_base   worst    mean
+candidate                                                            
+dist100+dist50            0.1933      0.1736   0.1514  0.1933  0.1728
+dist100+dist50+m3         0.2085      0.1654   0.1061  0.2085  0.1600
+dist50                    0.2100      0.1720   0.1246  0.2100  0.1689
+dist100                   0.1956      0.2046   0.2128  0.2128  0.2043
+m3 (no distractors)       0.3376      0.2477   0.0625  0.3376  0.2160

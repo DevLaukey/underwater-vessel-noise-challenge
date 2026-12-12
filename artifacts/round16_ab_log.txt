@@ -1,0 +1,17 @@
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3   -> m11      rmse 0.0911 bias -0.0048
+r11+v3   -> m13      rmse 0.0988 bias -0.0030
+r11+v3+ev -> m11      rmse 0.0861 bias -0.0039
+r11+v3+ev -> m13      rmse 0.0963 bias -0.0024
+validate_on     m11     m13   worst
+fs                                 
+r11+v3       0.0911  0.0988  0.0988
+r11+v3+ev    0.0861  0.0963  0.0963
+validate_on     m11     m13   worst
+fs                                 
+r11+v3       0.0911  0.0988  0.0988
+r11+v3+ev    0.0861  0.0963  0.0963

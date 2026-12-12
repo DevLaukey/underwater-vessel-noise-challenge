@@ -1,0 +1,15 @@
+=== start 30/11/2026 12:47:31.97 (detached) === 
+c25_a    -> c25_a  rmse 0.0673 bias -0.000
+c25_a    -> c25_b  rmse 0.2784 bias +0.123
+c25_b    -> c25_a  rmse 0.1426 bias -0.058
+c25_b    -> c25_b  rmse 0.1766 bias -0.019
+c25_ab   -> c25_a  rmse 0.1061 bias -0.033
+c25_ab   -> c25_b  rmse 0.1714 bias +0.016
+validate_on   c25_a   c25_b   worst
+candidate                          
+c25_a        0.0673  0.2784  0.2784
+c25_ab       0.1061  0.1714  0.1714
+c25_b        0.1426  0.1766  0.1766
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round26_c25_a.csv True mean 0.368 corr r25 0.985
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round26_c25_b.csv True mean 0.213 corr r25 0.937
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round26_c25_ab.csv True mean 0.241 corr r25 0.945

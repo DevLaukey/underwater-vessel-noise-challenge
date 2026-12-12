@@ -1,0 +1,28 @@
+{
+ "m19": {
+  "n_x4_train_rows": 18000,
+  "all_validated": {
+   "n": 10000,
+   "round19": 0.0717,
+   "round21_full": 0.0704
+  },
+  "x4_rows": {
+   "n": 3565,
+   "round19": 0.0737,
+   "round21_full": 0.0683
+  }
+ },
+ "m19_alt": {
+  "n_x4_train_rows": 18000,
+  "all_validated": {
+   "n": 10000,
+   "round19": 0.0846,
+   "round21_full": 0.083
+  },
+  "x4_rows": {
+   "n": 3611,
+   "round19": 0.088,
+   "round21_full": 0.0819
+  }
+ }
+}

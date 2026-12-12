@@ -1,0 +1,66 @@
+=== start 09/12/2026 10:59:21.51 (detached) === 
+generated holdout ho4_a0 mean 0.232
+generated holdout ho4_a1 mean 0.15
+generated holdout ho4_a2 mean 0.321
+generated holdout ho4_a3 mean 0.185
+generated holdout ho4_a4 mean 0.255
+generated holdout ho4_a5 mean 0.217
+generated holdout ho4_b0 mean 0.264
+generated holdout ho4_b1 mean 0.123
+generated holdout ho4_b2 mean 0.064
+generated holdout ho4_b3 mean 0.336
+generated holdout ho4_b4 mean 0.103
+generated holdout ho4_b5 mean 0.215
+fold-0 CNN windows 422400
+arm E w96e16x 18.8 min
+arm E w128e16 24.3 min
+arm F w128e16x 24.3 min
+=== start 09/12/2026 13:02:57.65 (detached) === 
+fold-0 CNN windows 422400
+arm F w160e16 36.4 min
+scored c25_a
+scored c25_b
+scored ho2_dist_loud
+scored ho2_chan_faint
+scored ho2_bg_dist
+scored ho2_a_mixed
+scored ho2_present_lo_chan
+scored ho2_blocks_dist
+scored ho3_r0
+scored ho3_r1
+scored ho3_r2
+scored ho3_r3
+scored ho3_r4
+scored ho3_r5
+scored ho3_r6
+scored ho3_r7
+scored ho3_x_chan
+scored ho3_x_dist
+scored ho3_x_short
+scored ho3_x_quiet_bg
+scored ho4_a0
+scored ho4_a1
+scored ho4_a2
+scored ho4_a3
+scored ho4_a4
+scored ho4_a5
+scored ho4_b0
+scored ho4_b1
+scored ho4_b2
+scored ho4_b3
+scored ho4_b4
+scored ho4_b5
+set        indist_worst  ho2_mean  ho2_worst  ho3_mean  ho3_worst  ho4_mean  ho4_worst
+candidate                                                                             
+D|L1|0.9         0.1143    0.1176     0.1358    0.1126     0.1399    0.1142     0.1360
+F|L1|0.8         0.1126    0.1173     0.1349    0.1121     0.1384    0.1154     0.1391
+D|L1|1.0         0.1173    0.1192     0.1410    0.1144     0.1432    0.1152     0.1391
+F|L1|0.9         0.1143    0.1167     0.1381    0.1124     0.1401    0.1149     0.1396
+D|L1|0.8         0.1127    0.1185     0.1362    0.1126     0.1385    0.1152     0.1427
+F|L1|1.0         0.1175    0.1188     0.1436    0.1146     0.1437    0.1165     0.1436
+E|L1|0.8         0.1151    0.1201     0.1385    0.1141     0.1411    0.1175     0.1438
+E|L1|0.9         0.1172    0.1197     0.1417    0.1146     0.1432    0.1172     0.1443
+E|L1|1.0         0.1207    0.1220     0.1473    0.1168     0.1471    0.1188     0.1489
+worst ho4 set per candidate: {'D|L1|0.8': 'ho4_b5', 'D|L1|0.9': 'ho4_b3', 'D|L1|1.0': 'ho4_b3', 'E|L1|0.8': 'ho4_b5', 'E|L1|0.9': 'ho4_b3', 'E|L1|1.0': 'ho4_b3', 'F|L1|0.8': 'ho4_b5', 'F|L1|0.9': 'ho4_b3', 'F|L1|1.0': 'ho4_b3'}
+DECISION pick: D|L1|0.9 (reference D|L1|0.9)
+=== exit code 0 09/12/2026 13:59:10.44 === 

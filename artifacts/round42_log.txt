@@ -1,0 +1,87 @@
+=== start 07/12/2026 16:19:08.90 (detached) === 
+generated c40_r_parts sh_chan_hi
+generated c40_r_parts sh_chan_lo
+generated c40_r_parts sh_faint
+generated c40_r_parts sh_loud
+generated c40_r_parts sh_blocks
+generated c40_r_parts sh_bg
+generated c40_r_parts sh_dist
+generated c40_r_parts sh_present_lo
+generated c40_r_parts sh_a_present_hi
+generated c42_r c42_00
+generated c42_r c42_01
+generated c42_r c42_02
+generated c42_r c42_03
+generated c42_r c42_04
+generated c42_r c42_05
+generated c42_r c42_06
+generated c42_r c42_07
+generated c42_r c42_08
+generated c42_r c42_09
+generated c42_r c42_10
+generated c42_r c42_11
+generated c42_r c42_12
+generated c42_r c42_13
+generated c42_r c42_14
+generated c42_r c42_15
+generated c42_r c42_16
+generated c42_r c42_17
+generated c42_r c42_18
+generated c42_r c42_19
+generated c42_r c42_20
+generated c42_r c42_21
+generated c42_r c42_22
+generated c42_r c42_23
+arm C windows 307200
+arm C w96e10x 8.9 min
+arm C w128e10 11.4 min
+L1 trained 7.3 min
+generated holdout ho2_dist_loud mean 0.33
+generated holdout ho2_chan_faint mean 0.106
+generated holdout ho2_bg_dist mean 0.236
+generated holdout ho2_a_mixed mean 0.388
+generated holdout ho2_present_lo_chan mean 0.159
+generated holdout ho2_blocks_dist mean 0.232
+scored c25_a
+scored c25_b
+scored sh_chan_hi
+scored sh_chan_lo
+scored sh_faint
+scored sh_loud
+scored sh_blocks
+scored sh_bg
+scored sh_dist
+scored sh_present_lo
+scored sh_a_present_hi
+scored ho_chan_dist
+scored ho_faint_bg
+scored ho_loud_blocks
+scored ho_dist_lo
+scored ho_mid
+scored ho_a_chan_hi
+scored ho2_dist_loud
+scored ho2_chan_faint
+scored ho2_bg_dist
+scored ho2_a_mixed
+scored ho2_present_lo_chan
+scored ho2_blocks_dist
+set        indist_worst  r38_mean  r38_worst  ho_mean  ho_worst  ho2_mean  ho2_worst
+candidate                                                                           
+C|L1|0.9         0.1121    0.1129     0.1333   0.1306    0.1813    0.1209     0.1413
+C|L0|1.0         0.1144    0.1145     0.1342   0.1309    0.1784    0.1216     0.1415
+C|L1|1.0         0.1144    0.1145     0.1342   0.1309    0.1784    0.1216     0.1415
+C|L0|0.9         0.1115    0.1126     0.1332   0.1309    0.1823    0.1211     0.1421
+C|L1|0.8         0.1112    0.1129     0.1338   0.1323    0.1869    0.1224     0.1453
+B|L0|1.0         0.1128    0.1174     0.1434   0.1352    0.1872    0.1256     0.1478
+B|L1|1.0         0.1128    0.1174     0.1434   0.1352    0.1872    0.1256     0.1478
+B|L1|0.9         0.1107    0.1157     0.1415   0.1349    0.1898    0.1248     0.1479
+C|L0|0.8         0.1102    0.1127     0.1339   0.1335    0.1898    0.1236     0.1486
+B|L0|0.9         0.1102    0.1155     0.1415   0.1352    0.1909    0.1251     0.1489
+B|L1|0.8         0.1101    0.1155     0.1410   0.1364    0.1948    0.1262     0.1517
+C|L1|0.7         0.1117    0.1144     0.1358   0.1359    0.1950    0.1261     0.1530
+B|L0|0.8         0.1092    0.1154     0.1412   0.1376    0.1978    0.1275     0.1553
+B|L1|0.7         0.1108    0.1168     0.1419   0.1396    0.2022    0.1295     0.1590
+C|L0|0.7         0.1106    0.1148     0.1377   0.1385    0.2003    0.1290     0.1603
+B|L0|0.7         0.1098    0.1172     0.1425   0.1422    0.2075    0.1325     0.1666
+DECISION pick: C|L1|0.9 (reference B|L0|0.8)
+=== exit code 0 07/12/2026 16:57:32.70 === 

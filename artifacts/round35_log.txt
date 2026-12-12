@@ -1,0 +1,13 @@
+=== start 02/12/2026 16:46:50.77 (detached) === 
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+candidate  c25_a  c25_b  worst
+  stacker 0.0842 0.1209 0.1209
+fixed_0.7 0.1018 0.1234 0.1234
+fixed_0.6 0.0988 0.1237 0.1237
+fixed_0.8 0.1054 0.1247 0.1247
+fixed_0.5 0.0967 0.1255 0.1255
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round35.csv candidate stacker checks True mean 0.224 corr r32 0.9492
+=== exit code 0 03/12/2026 17:03:50.59 === 

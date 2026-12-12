@@ -1,0 +1,24 @@
+Title: External data declaration: VTUAD v1.3.2 (CC BY 4.0) and Natural Earth
+
+This post declares the external data used in my final submissions and my research write-up.
+
+1. VTUAD v1.3.2 (rebuilt), used for model training
+Title: VTUAD: An AIS-Auto-Labeled Vessel-Type Underwater Acoustic Dataset Reconstructed from Ocean Networks Canada Archives
+Authors: Hao Yuan, Wenbo Wang, Tian Li, Guici Chen, Lingjiang Zeng, Sixian Liu
+Source: https://doi.org/10.5281/zenodo.23037895
+Licence: CC BY 4.0. Upstream recordings: Ocean Networks Canada, https://doi.org/10.17616/R3RW43
+Access: free download from Zenodo. No account and no payment.
+Files: the strict-interval WAV archives, 509 vessel-folder clips and 16 background-folder clips, plus the registry, checksum and documentation files.
+Preprocessing: the 2-second band-power conversion from the starter notebook, in the 25 test bands. Every clip passes its published SHA-256 check.
+Use: excerpts are added to released South African background windows in linear energy to build my own training mixtures. Vessel-folder excerpts count in the target. Background-folder excerpts are added as uncounted interference. Vessel types and MMSI are not used. hull_id is used only to keep vessels apart in validation.
+
+2. Natural Earth 1:50m land polygons, v5.1.2, used as a map outline only
+Source: https://github.com/nvkelso/natural-earth-vector
+Licence: public domain
+No model uses this file.
+
+3. HearMyShip, tested and dropped
+Source: https://hearmyship.fer.hr/ and https://doi.org/10.57760/sciencedb.13099
+I tested third-octave vessel spectra from the public site in an early experiment in October. My final submissions and my write-up do not use them.
+
+No AIS data and no pretrained models are used.

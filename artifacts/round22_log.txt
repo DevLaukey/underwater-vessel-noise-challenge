@@ -1,0 +1,330 @@
+  x5 m19_sub 400/6000
+  x5 m19_sub 800/6000
+  x5 m19_sub 1200/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 1600/6000
+  x5 m19_sub 2000/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 2400/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 2800/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 3200/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 3600/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 4000/6000
+  x5 m19_sub 4400/6000
+  x5 m19_sub 4800/6000
+  x5 m19_sub 5200/6000
+  x5 m19_sub 5600/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:132: RuntimeWarning: overflow encountered in power
+  P = np.broadcast_to(10 ** (x[:NB] / 10), Mo.shape).copy()
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_sub 6000/6000
+  x5 m19_extra 400/12000
+  x5 m19_extra 800/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 1200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Python311\Lib\site-packages\scipy\optimize\_lsq\common.py:234: RuntimeWarning: overflow encountered in scalar divide
+  ratio = actual_reduction / predicted_reduction
+  x5 m19_extra 1600/12000
+  x5 m19_extra 2000/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 2400/12000
+  x5 m19_extra 2800/12000
+  x5 m19_extra 3200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 3600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 4000/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 4400/12000
+  x5 m19_extra 4800/12000
+  x5 m19_extra 5200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 5600/12000
+  x5 m19_extra 6000/12000
+  x5 m19_extra 6400/12000
+  x5 m19_extra 6800/12000
+  x5 m19_extra 7200/12000
+  x5 m19_extra 7600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:132: RuntimeWarning: overflow encountered in power
+  P = np.broadcast_to(10 ** (x[:NB] / 10), Mo.shape).copy()
+  x5 m19_extra 8000/12000
+  x5 m19_extra 8400/12000
+  x5 m19_extra 8800/12000
+  x5 m19_extra 9200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 9600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 10000/12000
+  x5 m19_extra 10400/12000
+  x5 m19_extra 10800/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 11200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 11600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_extra 12000/12000
+x5 ready m19
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 400/6000
+  x5 m19_alt_sub 800/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 1200/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 1600/6000
+  x5 m19_alt_sub 2000/6000
+  x5 m19_alt_sub 2400/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 2800/6000
+  x5 m19_alt_sub 3200/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 3600/6000
+  x5 m19_alt_sub 4000/6000
+  x5 m19_alt_sub 4400/6000
+  x5 m19_alt_sub 4800/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 5200/6000
+  x5 m19_alt_sub 5600/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_sub 6000/6000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 400/12000
+  x5 m19_alt_extra 800/12000
+  x5 m19_alt_extra 1200/12000
+  x5 m19_alt_extra 1600/12000
+  x5 m19_alt_extra 2000/12000
+  x5 m19_alt_extra 2400/12000
+  x5 m19_alt_extra 2800/12000
+  x5 m19_alt_extra 3200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 3600/12000
+  x5 m19_alt_extra 4000/12000
+  x5 m19_alt_extra 4400/12000
+  x5 m19_alt_extra 4800/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:132: RuntimeWarning: overflow encountered in power
+  P = np.broadcast_to(10 ** (x[:NB] / 10), Mo.shape).copy()
+  x5 m19_alt_extra 5200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 5600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 6000/12000
+  x5 m19_alt_extra 6400/12000
+  x5 m19_alt_extra 6800/12000
+  x5 m19_alt_extra 7200/12000
+  x5 m19_alt_extra 7600/12000
+  x5 m19_alt_extra 8000/12000
+  x5 m19_alt_extra 8400/12000
+  x5 m19_alt_extra 8800/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 9200/12000
+  x5 m19_alt_extra 9600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Python311\Lib\site-packages\scipy\optimize\_lsq\common.py:234: RuntimeWarning: overflow encountered in scalar divide
+  ratio = actual_reduction / predicted_reduction
+  x5 m19_alt_extra 10000/12000
+  x5 m19_alt_extra 10400/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 10800/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 11200/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 m19_alt_extra 11600/12000
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:132: RuntimeWarning: overflow encountered in power
+  P = np.broadcast_to(10 ** (x[:NB] / 10), Mo.shape).copy()
+  x5 m19_alt_extra 12000/12000
+x5 ready m19_alt
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+  x5 test 400/1500
+  x5 test 800/1500
+  x5 test 1200/1500
+  x5 test 1500/1500
+x5 test ready
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3+ev+x4+x5 -> m19      rmse 0.0700 bias +0.0023
+r11+v3+ev+x4+x5 -> m19_alt  rmse 0.0824 bias -0.0096
+validate_on       m19  m19_alt   worst
+fs                                    
+r11+v3+ev+x4+x5  0.07   0.0824  0.0824
+round22 {'m19': {'all_validated': {'n': 10000, 'round21': 0.0704, 'round22': 0.07}, 'x4_rows': {'n': 3565, 'round21': 0.0683, 'round22': 0.0668}}, 'm19_alt': {'all_validated': {'n': 10000, 'round21': 0.083, 'round22': 0.0824}, 'x4_rows': {'n': 3611, 'round21': 0.0819, 'round22': 0.0814}}}
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round22.py", line 142, in <module>
+    {"data": data, "full_ab": full_ab, "final": final}[s]()
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round22.py", line 131, in final
+    round21.final(fs=FS, full=True)
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 231, in final
+    Ft, tn = round12.assemble(Fa, an, MFt, (((Dt, round14.v3_test()), EVt), x4_test()), dn, fs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round22.py", line 128, in assemble
+    return orig_assemble(F, names, MF, D, dn, fs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round22.py", line 88, in assemble
+    X, nm = assemble0(F, names, MF, D0, dn, fs.replace("+x5", ""))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round22.py", line 88, in assemble
+    X, nm = assemble0(F, names, MF, D0, dn, fs.replace("+x5", ""))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 163, in assemble
+    X, nm = base_assemble(F, names, MF, D0, dn, fs.replace("+x4", ""))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round16.py", line 209, in assemble
+    X, n = base_assemble(F, names, MF, D0, dn, "r11+v3")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round14.py", line 69, in assemble
+    X, n = np.c_[X, V3], n + matcher_v3.FEATURE_NAMES
+           ~~~~~^^^^^^^
+  File "C:\Python311\Lib\site-packages\numpy\lib\index_tricks.py", line 418, in __getitem__
+    res = self.concatenate(tuple(objs), axis=axis)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 0, the array at index 0 has size 1500 and the array at index 1 has size 1

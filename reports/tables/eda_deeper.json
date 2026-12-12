@@ -1,0 +1,161 @@
+{
+ "scaling_TEST": {
+  "background": {
+   "n": 560,
+   "slope_event_vs_floor": 1.002,
+   "corr_event_floor": 0.826,
+   "slope_gain_vs_floor": 1.0,
+   "snr_p10_50_90": [
+    7.1,
+    16.7,
+    28.7
+   ]
+  },
+  "vessel": {
+   "n": 608,
+   "slope_event_vs_floor": 0.987,
+   "corr_event_floor": 0.839,
+   "slope_gain_vs_floor": 1.001,
+   "snr_p10_50_90": [
+    6.2,
+    15.0,
+    27.8
+   ]
+  }
+ },
+ "scaling_m3_base": {
+  "background": {
+   "n": 51,
+   "slope_event_vs_floor": 0.826,
+   "corr_event_floor": 0.792,
+   "slope_gain_vs_floor": 0.75,
+   "snr_p10_50_90": [
+    4.4,
+    12.5,
+    24.3
+   ]
+  },
+  "vessel": {
+   "n": 1367,
+   "slope_event_vs_floor": 0.782,
+   "corr_event_floor": 0.719,
+   "slope_gain_vs_floor": 0.778,
+   "snr_p10_50_90": [
+    7.3,
+    19.0,
+    35.2
+   ]
+  }
+ },
+ "scaling_m10_dist100": {
+  "background": {
+   "n": 894,
+   "slope_event_vs_floor": 0.057,
+   "corr_event_floor": 0.053,
+   "slope_gain_vs_floor": 0.041,
+   "snr_p10_50_90": [
+    -10.3,
+    17.0,
+    40.5
+   ]
+  },
+  "vessel": {
+   "n": 1253,
+   "slope_event_vs_floor": 0.048,
+   "corr_event_floor": 0.042,
+   "slope_gain_vs_floor": 0.055,
+   "snr_p10_50_90": [
+    -6.8,
+    19.8,
+    46.0
+   ]
+  }
+ },
+ "vessel_excerpt_position": {
+  "minutes_from_clip_loudest_p10_50_90": [
+   -1.58,
+   0.0,
+   2.52
+  ],
+  "loudness_rank_of_excerpt_mean": 0.521,
+  "loudness_rank_frac_top20pct": 0.238
+ },
+ "background_excerpt_position": {
+  "frac_pos_p10_50_90": [
+   0.1,
+   0.5,
+   0.9
+  ],
+  "loudness_rank_mean": 0.528,
+  "loudness_rank_frac_top20pct": 0.22
+ },
+ "reuse_gain_sd_db": {
+  "background": 16.19,
+  "vessel": 15.17
+ },
+ "floor_level_sd_db": 13.32,
+ "cooccurrence": {
+  "p_vessel": 0.35,
+  "p_background": 0.337,
+  "p_both": 0.099,
+  "p_both_if_independent": 0.118
+ },
+ "composition_by_nearest_site": {
+  "1 Richards Bay": {
+   "background": 0.256,
+   "background+vessel": 0.123,
+   "none": 0.315,
+   "vessel": 0.306,
+   "n": 496
+  },
+  "13 Saldhana Bay": {
+   "background": 0.232,
+   "background+vessel": 0.122,
+   "none": 0.359,
+   "vessel": 0.287,
+   "n": 237
+  },
+  "5 St Croix Island": {
+   "background": 0.244,
+   "background+vessel": 0.168,
+   "none": 0.288,
+   "vessel": 0.3,
+   "n": 250
+  },
+  "7 St_Francis": {
+   "background": 0.203,
+   "background+vessel": 0.026,
+   "none": 0.617,
+   "vessel": 0.154,
+   "n": 462
+  }
+ },
+ "typology_by_kinds": {
+  "background": {
+   "flat": 14,
+   "multi": 128,
+   "single": 215
+  },
+  "background+vessel": {
+   "flat": 1,
+   "multi": 86,
+   "single": 61
+  },
+  "none": {
+   "flat": 182,
+   "multi": 183,
+   "single": 253
+  },
+  "vessel": {
+   "flat": 12,
+   "multi": 105,
+   "single": 260
+  }
+ },
+ "missing_first_by_kinds": {
+  "background": 0.37,
+  "background+vessel": 0.243,
+  "none": 0.54,
+  "vessel": 0.324
+ }
+}

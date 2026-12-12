@@ -1,0 +1,57 @@
+Wed Nov 25 11:08:33 EAST 2026
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: overflow encountered in power
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\exact_v4.py:134: RuntimeWarning: invalid value encountered in multiply
+  P += 10 ** ((x[NB + e * k1:NB + (e + 1) * k1] @ LEG[:k1]) / 10)[None] * T
+{
+ "variant": "m19",
+ "n": 480,
+ "cand": "entry",
+ "kc": 3,
+ "kcv": 10,
+ "kcb": 4,
+ "rmse_x4": 0.1009,
+ "rmse_label_oracle": 0.0644,
+ "by_cat": {
+  "absent_ok": {
+   "n": 183,
+Wed Nov 25 11:13:28 EAST 2026
+{
+ "variant": "m19",
+ "n": 480,
+ "cand": "clip",
+ "kc": 3,
+ "kcv": 10,
+ "kcb": 16,
+ "rmse_x4": 0.091,
+ "rmse_label_oracle": 0.0618,
+ "by_cat": {
+  "absent_ok": {
+   "n": 183,
+Wed Nov 25 11:52:24 EAST 2026
+{
+ "variant": "m19_alt",
+ "n": 480,
+ "cand": "entry",
+ "kc": 3,
+ "kcv": 10,
+ "kcb": 4,
+ "rmse_x4": 0.0994,
+ "rmse_label_oracle": 0.0709,
+ "by_cat": {
+  "absent_ok": {
+   "n": 111,
+Wed Nov 25 11:56:25 EAST 2026
+{
+ "variant": "m19_alt",
+ "n": 480,
+ "cand": "clip",
+ "kc": 3,
+ "kcv": 10,
+ "kcb": 16,
+ "rmse_x4": 0.1135,
+ "rmse_label_oracle": 0.074,
+ "by_cat": {
+  "absent_ok": {
+   "n": 115,
+Wed Nov 25 12:38:20 EAST 2026

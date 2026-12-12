@@ -1,0 +1,7 @@
+=== start 09/12/2026 16:58:10.14 (detached) === 
+pick G|L1|0.9
+CNN windows 660000
+final w96e10x seed 20261064 19.3 min
+final w128e10 seed 20261064 24.9 min
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round48.csv pick G|L1|0.9 checks True mean 0.169 corr r45 0.9959 mean diff vs r45 -0.001
+=== exit code 0 09/12/2026 17:42:38.69 === 

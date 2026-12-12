@@ -1,0 +1,15 @@
+ready test
+ready m11
+ready m13
+r11      -> m11      rmse 0.0973 bias -0.0039
+r11      -> m13      rmse 0.1050 bias -0.0019
+r11+v3   -> m11      rmse 0.0911 bias -0.0048
+r11+v3   -> m13      rmse 0.0988 bias -0.0030
+validate_on     m11     m13   worst
+fs                                 
+r11          0.0973  0.1050  0.1050
+r11+v3       0.0911  0.0988  0.0988
+validate_on     m11     m13   worst
+fs                                 
+r11          0.0973  0.1050  0.1050
+r11+v3       0.0911  0.0988  0.0988

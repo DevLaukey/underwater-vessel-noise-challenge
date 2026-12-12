@@ -1,0 +1,253 @@
+{
+ "windows": {
+  "typology": {
+   "single": 789,
+   "multi": 502,
+   "flat": 209
+  },
+  "missing_minutes": {
+   "0": 775,
+   "1": 717,
+   "2": 7,
+   "3": 1
+  },
+  "miss_first": 0.416,
+  "miss_last": 0.06666666666666667,
+  "contrast_p10_50_90": [
+   4.5,
+   15.5,
+   28.8
+  ],
+  "burst_runs": {
+   "0": 209,
+   "1": 789,
+   "2": 430,
+   "3": 62,
+   "4": 9,
+   "5": 1
+  },
+  "peak_minute_counts": {
+   "1": 14,
+   "2": 112,
+   "3": 119,
+   "4": 116,
+   "5": 117,
+   "6": 118,
+   "7": 123,
+   "8": 108,
+   "9": 86,
+   "10": 105,
+   "11": 109,
+   "12": 112,
+   "13": 124,
+   "14": 107,
+   "15": 30
+  }
+ },
+ "reference_windows": {
+  "SA bank": {
+   "typology": {
+    "flat": 0.816,
+    "single": 0.135,
+    "multi": 0.049
+   },
+   "contrast_p10_50_90": [
+    0.4,
+    1.5,
+    9.9
+   ]
+  },
+  "m3_base": {
+   "typology": {
+    "single": 0.542,
+    "flat": 0.256,
+    "multi": 0.202
+   },
+   "contrast_p10_50_90": [
+    1.8,
+    15.1,
+    33.7
+   ]
+  },
+  "m10_dist100": {
+   "typology": {
+    "single": 0.48,
+    "multi": 0.437,
+    "flat": 0.083
+   },
+   "contrast_p10_50_90": [
+    6.5,
+    18.1,
+    35.3
+   ]
+  }
+ },
+ "events": {
+  "TEST": {
+   "events_rms<=1": 1168,
+   "windows_with_event": 882,
+   "bg_kind_frac": 0.479,
+   "window_composition": {
+    "vessel": 377,
+    "background": 357,
+    "background+vessel": 148
+   },
+   "no_event_windows": 618,
+   "events_per_window": {
+    "1": 621,
+    "2": 236,
+    "3": 25
+   },
+   "by_kind": {
+    "background": {
+     "peak_snr_db": 12.53,
+     "span_min": 3.0,
+     "tilt": -0.199,
+     "energy_frac": 0.201,
+     "rms": 0.593,
+     "margin_db": -0.468
+    },
+    "vessel": {
+     "peak_snr_db": 11.076,
+     "span_min": 3.0,
+     "tilt": -0.39,
+     "energy_frac": 0.151,
+     "rms": 0.597,
+     "margin_db": 0.351
+    }
+   }
+  },
+  "m10_dist100": {
+   "events_rms<=1": 2147,
+   "windows_with_event": 1210,
+   "bg_kind_frac": 0.416,
+   "window_composition": {
+    "vessel": 470,
+    "background+vessel": 409,
+    "background": 331
+   },
+   "no_event_windows": 290,
+   "events_per_window": {
+    "1": 456,
+    "2": 571,
+    "3": 183
+   },
+   "by_kind": {
+    "background": {
+     "peak_snr_db": 12.701,
+     "span_min": 3.0,
+     "tilt": -0.195,
+     "energy_frac": 0.222,
+     "rms": 0.608,
+     "margin_db": -0.41
+    },
+    "vessel": {
+     "peak_snr_db": 12.092,
+     "span_min": 3.0,
+     "tilt": 0.178,
+     "energy_frac": 0.213,
+     "rms": 0.618,
+     "margin_db": 0.469
+    }
+   }
+  },
+  "m3_base": {
+   "events_rms<=1": 1418,
+   "windows_with_event": 987,
+   "bg_kind_frac": 0.036,
+   "window_composition": {
+    "vessel": 938,
+    "background": 26,
+    "background+vessel": 23
+   },
+   "no_event_windows": 513,
+   "events_per_window": {
+    "1": 623,
+    "2": 297,
+    "3": 67
+   },
+   "by_kind": {
+    "background": {
+     "peak_snr_db": 9.396,
+     "span_min": 2.0,
+     "tilt": -2.719,
+     "energy_frac": 0.091,
+     "rms": 0.651,
+     "margin_db": -0.045
+    },
+    "vessel": {
+     "peak_snr_db": 12.802,
+     "span_min": 3.0,
+     "tilt": 0.067,
+     "energy_frac": 0.214,
+     "rms": 0.588,
+     "margin_db": 0.572
+    }
+   }
+  }
+ },
+ "clip_reuse": {
+  "vessel": {
+   "events": 608,
+   "distinct_clips": 184,
+   "max_reuse": 28
+  },
+  "background": {
+   "events": 560,
+   "distinct_clips": 16,
+   "max_reuse": 96
+  }
+ },
+ "vessel_types_matched": {
+  "tug": 227,
+  "cargo": 156,
+  "fishing": 65,
+  "passengership": 44,
+  "pleasurecraft": 37,
+  "tanker": 26,
+  "other": 18,
+  "dredger": 12,
+  "background": 11,
+  "pilotvessel": 9,
+  "sailing": 2,
+  "rescue": 1
+ },
+ "vessel_types_library": {
+  "tug": 188,
+  "cargo": 97,
+  "passengership": 71,
+  "other": 40,
+  "fishing": 34,
+  "pleasurecraft": 32,
+  "background": 22,
+  "dredger": 8,
+  "sailing": 6,
+  "tanker": 5,
+  "rescue": 4,
+  "pilotvessel": 2
+ },
+ "stations": {
+  "nearest_site": {
+   "1 Richards Bay": 496,
+   "7 St_Francis": 462,
+   "5 St Croix Island": 250,
+   "13 Saldhana Bay": 237,
+   "4 Bird Island": 17,
+   "9 Fish Hoek": 15,
+   "3 Cape_Recife": 9,
+   "10 Sea Point": 7,
+   "2 Durban": 5,
+   "6 Riy_Banks": 2
+  },
+  "max_prob_median": 1.0,
+  "nn_dist_median_test": 7.1088757806738165,
+  "nn_dist_median_sa": 3.949806191749186,
+  "test_frac_beyond_sa_p95": 0.26666666666666666
+ },
+ "duplicates": {
+  "minute_rows": 21766,
+  "duplicated_rows": 0,
+  "distinct_dup_vectors": 0,
+  "windows_with_dup": 0
+ }
+}

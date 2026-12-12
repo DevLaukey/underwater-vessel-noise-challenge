@@ -1,0 +1,10 @@
+=== start 12/12/2026  8:49:27.50 (detached) === 
+pick GJ|L1|0.9
+CNN windows 840000
+final J w96e10x 85.1 min
+final J w128e10 51.3 min
+CNNs averaged: ['w96e10x_J_final.pt', 'w128e10_J_final.pt', 'w96e10x_final.pt', 'w128e10_final.pt', 'w96e10x_s47_final.pt', 'w128e10_s47_final.pt']
+vs round45 corr 0.9942 mean diff -0.0007
+vs round48 corr 0.9981 mean diff 0.0003
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round50.csv pick GJ|L1|0.9 checks True mean 0.169
+=== exit code 0 12/12/2026 11:06:18.05 === 

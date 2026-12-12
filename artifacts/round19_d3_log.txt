@@ -1,0 +1,24 @@
+=== start Fri Nov 13 12:44:22 EAST 2026
+features ready m19
+v3 ready m19 _d3
+window events ready m19
+event-training set ready m19
+features ready m19_alt
+v3 ready m19_alt _d3
+window events ready m19_alt
+event-training set ready m19_alt
+test caches ready
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3   -> m19      rmse 0.0806 bias +0.0043
+r11+v3   -> m19_alt  rmse 0.0940 bias -0.0114
+r11+v3+ev -> m19      rmse 0.0717 bias +0.0026
+r11+v3+ev -> m19_alt  rmse 0.0846 bias -0.0100
+validate_on     m19  m19_alt   worst
+fs                                  
+r11+v3       0.0806   0.0940  0.0940
+r11+v3+ev    0.0717   0.0846  0.0846
+round19_d3 {'r11+v3': {'m19': 0.0806, 'm19_alt': 0.094, 'worst': 0.094}, 'r11+v3+ev': {'m19': 0.0717, 'm19_alt': 0.0846, 'worst': 0.0846}}

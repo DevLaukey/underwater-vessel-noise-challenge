@@ -1,0 +1,34 @@
+{
+ "variant": "m19_alt",
+ "n": 400,
+ "no_event": 0.11,
+ "entry_topK_recall": 0.703,
+ "entry_topK_distinct_clips": 1.18,
+ "clip_recall_all": {
+  "top1": 0.672,
+  "top3": 0.738,
+  "top5": 0.748,
+  "top10": 0.77,
+  "top20": 0.795,
+  "top40": 0.818,
+  "top80": 0.845
+ },
+ "clip_recall_y>=0.1": {
+  "top1": 0.825,
+  "top3": 0.884,
+  "top5": 0.896,
+  "top10": 0.907,
+  "top20": 0.929,
+  "top40": 0.944,
+  "top80": 0.966
+ },
+ "clip_recall_y<0.1": {
+  "top1": 0.364,
+  "top3": 0.439,
+  "top5": 0.447,
+  "top10": 0.492,
+  "top20": 0.523,
+  "top40": 0.561,
+  "top80": 0.598
+ }
+}

@@ -1,0 +1,16 @@
+=== start 30/11/2026 14:40:43.19 (detached) === 
+fold 0 done
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+ a_cnn  c25_a  c25_b  worst
+   0.5 0.0996 0.1415 0.1415
+   0.6 0.1019 0.1418 0.1418
+   0.4 0.0980 0.1422 0.1422
+   0.3 0.0971 0.1438 0.1438
+   0.8 0.1085 0.1451 0.1451
+   0.2 0.0969 0.1463 0.1463
+   0.0 0.0989 0.1538 0.1538
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round28.csv a_cnn 0.5 checks True mean 0.228 corr r27 0.9499
+=== exit code 0 30/11/2026 16:12:12.88 === 

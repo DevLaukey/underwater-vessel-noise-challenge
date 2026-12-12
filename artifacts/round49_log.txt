@@ -1,0 +1,140 @@
+=== start 11/12/2026 13:24:07.49 (detached) === 
+generated holdout ho6_a0 mean 0.17
+generated holdout ho6_a1 mean 0.381
+generated holdout ho6_a2 mean 0.265
+generated holdout ho6_a3 mean 0.341
+generated holdout ho6_b0 mean 0.109
+generated holdout ho6_b1 mean 0.313
+generated holdout ho6_b2 mean 0.165
+generated holdout ho6_b3 mean 0.115
+generated holdout ho6_c0 mean 0.273
+generated holdout ho6_c1 mean 0.353
+generated holdout ho6_c2 mean 0.26
+generated holdout ho6_c3 mean 0.118
+generated c49_r c49_00
+generated c49_r c49_01
+generated c49_r c49_02
+generated c49_r c49_03
+generated c49_r c49_04
+generated c49_r c49_05
+generated c49_r c49_06
+generated c49_r c49_07
+generated c49_r c49_08
+generated c49_r c49_09
+generated c49_r c49_10
+generated c49_r c49_11
+generated c49_r c49_12
+generated c49_r c49_13
+generated c49_r c49_14
+generated c49_r c49_15
+generated c49_r c49_16
+generated c49_r c49_17
+generated c49_r c49_18
+generated c49_r c49_19
+generated c49_r c49_20
+generated c49_r c49_21
+generated c49_r c49_22
+generated c49_r c49_23
+generated c49_r c49_24
+generated c49_r c49_25
+generated c49_r c49_26
+generated c49_r c49_27
+generated c49_r c49_28
+generated c49_r c49_29
+generated c49_r c49_30
+generated c49_r c49_31
+generated c49_r c49_32
+generated c49_r c49_33
+generated c49_r c49_34
+generated c49_r c49_35
+generated c49_r c49_36
+generated c49_r c49_37
+generated c49_r c49_38
+generated c49_r c49_39
+generated c49_r c49_40
+generated c49_r c49_41
+generated c49_r c49_42
+generated c49_r c49_43
+generated c49_r c49_44
+generated c49_r c49_45
+generated c49_r c49_46
+generated c49_r c49_47
+arm J windows 537600
+arm J w96e10x 16.2 min
+arm J w128e10 20.2 min
+scored c25_a
+scored c25_b
+scored ho2_dist_loud
+scored ho2_chan_faint
+scored ho2_bg_dist
+scored ho2_a_mixed
+scored ho2_present_lo_chan
+scored ho2_blocks_dist
+scored ho3_r0
+scored ho3_r1
+scored ho3_r2
+scored ho3_r3
+scored ho3_r4
+scored ho3_r5
+scored ho3_r6
+scored ho3_r7
+scored ho3_x_chan
+scored ho3_x_dist
+scored ho3_x_short
+scored ho3_x_quiet_bg
+scored ho4_a0
+scored ho4_a1
+scored ho4_a2
+scored ho4_a3
+scored ho4_a4
+scored ho4_a5
+scored ho4_b0
+scored ho4_b1
+scored ho4_b2
+scored ho4_b3
+scored ho4_b4
+scored ho4_b5
+scored ho5_a0
+scored ho5_a1
+scored ho5_a2
+scored ho5_a3
+scored ho5_a4
+scored ho5_a5
+scored ho5_b0
+scored ho5_b1
+scored ho5_b2
+scored ho5_b3
+scored ho5_b4
+scored ho5_b5
+scored ho6_a0
+scored ho6_a1
+scored ho6_a2
+scored ho6_a3
+scored ho6_b0
+scored ho6_b1
+scored ho6_b2
+scored ho6_b3
+scored ho6_c0
+scored ho6_c1
+scored ho6_c2
+scored ho6_c3
+set        indist_worst  ho2_worst  ho3_worst  ho4_worst  ho5_mean  ho5_worst  ho6_mean  ho6_worst
+candidate                                                                                         
+GJ|L1|0.8        0.1093     0.1333     0.1337     0.1382    0.1184     0.1395    0.1123     0.1345
+G|L1|0.8         0.1104     0.1348     0.1364     0.1404    0.1199     0.1418    0.1135     0.1352
+DJ|L1|0.8        0.1099     0.1333     0.1334     0.1384    0.1188     0.1396    0.1127     0.1352
+GJ|L1|0.9        0.1102     0.1301     0.1339     0.1304    0.1174     0.1378    0.1120     0.1361
+DJ|L1|0.9        0.1110     0.1316     0.1337     0.1315    0.1179     0.1380    0.1124     0.1369
+G|L1|0.9         0.1115     0.1315     0.1372     0.1322    0.1192     0.1406    0.1134     0.1370
+D|L1|0.8         0.1127     0.1362     0.1385     0.1427    0.1222     0.1444    0.1153     0.1370
+J|L1|0.8         0.1101     0.1339     0.1322     0.1375    0.1184     0.1387    0.1130     0.1371
+GJ|L1|1.0        0.1125     0.1344     0.1360     0.1327    0.1181     0.1389    0.1133     0.1390
+J|L1|0.9         0.1114     0.1327     0.1324     0.1319    0.1177     0.1373    0.1130     0.1392
+D|L1|0.9         0.1143     0.1358     0.1399     0.1360    0.1220     0.1437    0.1156     0.1393
+DJ|L1|1.0        0.1135     0.1362     0.1358     0.1341    0.1188     0.1391    0.1138     0.1400
+G|L1|1.0         0.1141     0.1361     0.1398     0.1347    0.1202     0.1421    0.1149     0.1402
+J|L1|1.0         0.1142     0.1376     0.1345     0.1349    0.1189     0.1387    0.1146     0.1427
+D|L1|1.0         0.1173     0.1410     0.1432     0.1391    0.1235     0.1456    0.1176     0.1430
+worst ho6 set per candidate: {'DJ|L1|0.8': 'ho6_a1', 'DJ|L1|0.9': 'ho6_a1', 'DJ|L1|1.0': 'ho6_a1', 'D|L1|0.8': 'ho6_a1', 'D|L1|0.9': 'ho6_a1', 'D|L1|1.0': 'ho6_a1', 'GJ|L1|0.8': 'ho6_a1', 'GJ|L1|0.9': 'ho6_a1', 'GJ|L1|1.0': 'ho6_a1', 'G|L1|0.8': 'ho6_a1', 'G|L1|0.9': 'ho6_a1', 'G|L1|1.0': 'ho6_a1', 'J|L1|0.8': 'ho6_a1', 'J|L1|0.9': 'ho6_a1', 'J|L1|1.0': 'ho6_a1'}
+DECISION pick: GJ|L1|0.9 (reference G|L1|0.9)
+=== exit code 0 11/12/2026 14:40:43.16 === 

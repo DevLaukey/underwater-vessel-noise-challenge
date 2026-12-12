@@ -1,0 +1,18 @@
+bgaug          -> m3_base      rmse 0.0901 bias +0.018
+bgaug          -> m7_bedlow50  rmse 0.0951 bias +0.004
+bgaug          -> bgaug        rmse 0.1320 bias +0.014
+m3             -> m3_base      rmse 0.0625 bias +0.001
+m3             -> m7_bedlow50  rmse 0.1261 bias -0.049
+m3             -> bgaug        rmse 0.2194 bias -0.068
+m3+bed         -> m3_base      rmse 0.0684 bias +0.011
+m3+bed         -> m7_bedlow50  rmse 0.0682 bias +0.003
+m3+bed         -> bgaug        rmse 0.1747 bias -0.036
+m3+bed+bgaug   -> m3_base      rmse 0.0753 bias +0.015
+m3+bed+bgaug   -> m7_bedlow50  rmse 0.0764 bias +0.008
+m3+bed+bgaug   -> bgaug        rmse 0.1331 bias +0.015
+validate_on    bgaug  m3_base  m7_bedlow50   worst    mean
+candidate                                                 
+bgaug         0.1320   0.0901       0.0951  0.1320  0.1057
+m3+bed+bgaug  0.1331   0.0753       0.0764  0.1331  0.0950
+m3+bed        0.1747   0.0684       0.0682  0.1747  0.1038
+m3            0.2194   0.0625       0.1261  0.2194  0.1360

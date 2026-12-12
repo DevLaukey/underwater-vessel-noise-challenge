@@ -1,0 +1,73 @@
+=== start 09/12/2026 15:02:48.23 (detached) === 
+generated holdout ho5_a0 mean 0.291
+generated holdout ho5_a1 mean 0.193
+generated holdout ho5_a2 mean 0.176
+generated holdout ho5_a3 mean 0.138
+generated holdout ho5_a4 mean 0.291
+generated holdout ho5_a5 mean 0.282
+generated holdout ho5_b0 mean 0.334
+generated holdout ho5_b1 mean 0.152
+generated holdout ho5_b2 mean 0.223
+generated holdout ho5_b3 mean 0.218
+generated holdout ho5_b4 mean 0.167
+generated holdout ho5_b5 mean 0.221
+fold-0 CNN windows 422400
+arm G w96e10x seed 20261064 12.7 min
+arm G w128e10 seed 20261064 16.4 min
+scored c25_a
+scored c25_b
+scored ho2_dist_loud
+scored ho2_chan_faint
+scored ho2_bg_dist
+scored ho2_a_mixed
+scored ho2_present_lo_chan
+scored ho2_blocks_dist
+scored ho3_r0
+scored ho3_r1
+scored ho3_r2
+scored ho3_r3
+scored ho3_r4
+scored ho3_r5
+scored ho3_r6
+scored ho3_r7
+scored ho3_x_chan
+scored ho3_x_dist
+scored ho3_x_short
+scored ho3_x_quiet_bg
+scored ho4_a0
+scored ho4_a1
+scored ho4_a2
+scored ho4_a3
+scored ho4_a4
+scored ho4_a5
+scored ho4_b0
+scored ho4_b1
+scored ho4_b2
+scored ho4_b3
+scored ho4_b4
+scored ho4_b5
+scored ho5_a0
+scored ho5_a1
+scored ho5_a2
+scored ho5_a3
+scored ho5_a4
+scored ho5_a5
+scored ho5_b0
+scored ho5_b1
+scored ho5_b2
+scored ho5_b3
+scored ho5_b4
+scored ho5_b5
+set        indist_worst  ho2_worst  ho3_worst  ho4_mean  ho4_worst  ho5_mean  ho5_worst
+candidate                                                                              
+H|L1|0.9         0.1124     0.1343     0.1376    0.1126     0.1352    0.1198     0.1401
+G|L1|0.9         0.1115     0.1315     0.1372    0.1118     0.1322    0.1192     0.1406
+H|L1|0.8         0.1111     0.1337     0.1365    0.1137     0.1392    0.1203     0.1411
+G|L1|0.8         0.1104     0.1348     0.1364    0.1132     0.1404    0.1199     0.1418
+H|L1|1.0         0.1151     0.1391     0.1405    0.1134     0.1383    0.1210     0.1419
+G|L1|1.0         0.1141     0.1361     0.1398    0.1124     0.1347    0.1202     0.1421
+D|L1|0.9         0.1143     0.1358     0.1399    0.1142     0.1360    0.1220     0.1437
+D|L1|0.8         0.1127     0.1362     0.1385    0.1152     0.1427    0.1222     0.1444
+D|L1|1.0         0.1173     0.1410     0.1432    0.1152     0.1391    0.1235     0.1456
+worst ho5 set per candidate: {'D|L1|0.8': 'ho5_a5', 'D|L1|0.9': 'ho5_a5', 'D|L1|1.0': 'ho5_a5', 'G|L1|0.8': 'ho5_a5', 'G|L1|0.9': 'ho5_a5', 'G|L1|1.0': 'ho5_a5', 'H|L1|0.8': 'ho5_a5', 'H|L1|0.9': 'ho5_a5', 'H|L1|1.0': 'ho5_a5'}
+DECISION pick: G|L1|0.9 (reference D|L1|0.9)

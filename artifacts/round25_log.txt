@@ -1,0 +1,16 @@
+=== start 30/11/2026 11:32:26.92 (detached) === 
+c25_a          -> c25_a        rmse 0.0701 bias +0.002
+c25_a          -> c25_b        rmse 0.2797 bias +0.123
+c25_b          -> c25_a        rmse 0.1443 bias -0.058
+c25_b          -> c25_b        rmse 0.1842 bias -0.014
+c25_ab         -> c25_a        rmse 0.1068 bias -0.031
+c25_ab         -> c25_b        rmse 0.1820 bias +0.024
+validate_on   c25_a   c25_b   worst    mean
+candidate                                  
+c25_ab       0.1068  0.1820  0.1820  0.1444
+c25_b        0.1443  0.1842  0.1842  0.1642
+c25_a        0.0701  0.2797  0.2797  0.1749
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round25_c25_a.csv all checks passed: True | mean share 0.365 | corr with first submission 0.892
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round25_c25_b.csv all checks passed: True | mean share 0.225 | corr with first submission 0.676
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round25_c25_ab.csv all checks passed: True | mean share 0.258 | corr with first submission 0.749
+=== exit code 0 30/11/2026 11:38:13.76 === 

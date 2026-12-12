@@ -1,0 +1,47 @@
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+R3_strong_nolevel: trained+predicted in 105s
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+R3_whole_all: trained+predicted in 122s
+R3_whole_nolevel: trained+predicted in 99s
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+R3_mix_all: trained+predicted in 112s
+R3_mix_nolevel: trained+predicted in 98s
+        candidate  shrink_lam  shrink_c  default  eval_bgshift  eval_bgshift_strongchan  strong_channel  envelope_only  low_snr  high_snr    p30    p90  eval_whole_clip   mean  worst
+R3_strong_nolevel         1.0       0.0   0.1182        0.1400                   0.1758          0.1577         0.1266   0.1046    0.1373 0.1047 0.1444           0.1003 0.1310 0.1758
+       R3_mix_all         1.0       0.0   0.1196        0.1418                   0.1765          0.1591         0.1349   0.0999    0.1431 0.1034 0.1505           0.0912 0.1320 0.1765
+   R3_mix_nolevel         1.0       0.0   0.1224        0.1435                   0.1790          0.1606         0.1372   0.0990    0.1514 0.1045 0.1546           0.0911 0.1343 0.1790
+     R3_whole_all         1.0       0.0   0.2058        0.2103                   0.2319          0.2301         0.2706   0.1167    0.2907 0.1639 0.2741           0.0855 0.2080 0.2907
+ R3_whole_nolevel         1.0       0.0   0.2183        0.2245                   0.2437          0.2404         0.2893   0.1201    0.3136 0.1734 0.2924           0.0851 0.2201 0.3136
+
+Best by worst case (any shrinkage):
+        candidate  shrink_lam  shrink_c  default  eval_bgshift  eval_bgshift_strongchan  strong_channel  envelope_only  low_snr  high_snr    p30    p90  eval_whole_clip   mean  worst
+R3_strong_nolevel         1.0       0.0   0.1182        0.1400                   0.1758          0.1577         0.1266   0.1046    0.1373 0.1047 0.1444           0.1003 0.1310 0.1758
+R3_strong_nolevel         0.9       0.2   0.1216        0.1404                   0.1761          0.1601         0.1309   0.1020    0.1482 0.1077 0.1490           0.1031 0.1339 0.1761
+       R3_mix_all         0.9       0.2   0.1237        0.1425                   0.1764          0.1611         0.1397   0.0978    0.1540 0.1068 0.1558           0.0945 0.1352 0.1764
+       R3_mix_all         1.0       0.0   0.1196        0.1418                   0.1765          0.1591         0.1349   0.0999    0.1431 0.1034 0.1505           0.0912 0.1320 0.1765
+R3_strong_nolevel         0.9       0.1   0.1217        0.1399                   0.1769          0.1616         0.1315   0.0995    0.1509 0.1063 0.1513           0.1024 0.1342 0.1769
+       R3_mix_all         0.9       0.1   0.1247        0.1425                   0.1775          0.1630         0.1414   0.0962    0.1572 0.1062 0.1589           0.0942 0.1362 0.1775
+R3_strong_nolevel         0.9       0.0   0.1226        0.1401                   0.1783          0.1637         0.1329   0.0979    0.1543 0.1059 0.1542           0.1026 0.1353 0.1783
+   R3_mix_nolevel         1.0       0.0   0.1224        0.1435                   0.1790          0.1606         0.1372   0.0990    0.1514 0.1045 0.1546           0.0911 0.1343 0.1790
+
+Constants:
+   candidate  shrink_lam  shrink_c  default  eval_bgshift  eval_bgshift_strongchan  strong_channel  envelope_only  low_snr  high_snr    p30    p90  eval_whole_clip   mean  worst
+constant_0.0         0.0       0.0   0.3954        0.3930                   0.3935          0.3952         0.3917   0.2048    0.5569 0.3053 0.5300           0.3961 0.3962 0.5569
+constant_0.1         0.0       0.1   0.3510        0.3488                   0.3492          0.3508         0.3476   0.1848    0.4952 0.2784 0.4619           0.3516 0.3519 0.4952
+constant_0.2         0.0       0.2   0.3318        0.3299                   0.3302          0.3316         0.3290   0.2152    0.4475 0.2861 0.4072           0.3322 0.3341 0.4475
+constant_0.3         0.0       0.3   0.3420        0.3406                   0.3408          0.3419         0.3401   0.2802    0.4187 0.3258 0.3719           0.3422 0.3444 0.4187

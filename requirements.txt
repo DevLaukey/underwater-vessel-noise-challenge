@@ -1,0 +1,14 @@
+# Python 3.11.3 (Windows 11, x86-64). Versions used to produce all reported results.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.17.1
+scikit-learn==1.8.0
+lightgbm==4.6.0
+pyarrow==17.0.0          # pyarrow>=18 requires numpy>=2
+matplotlib==3.9.3
+pytest==9.1.1
+# CPU build: pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+
+psutil==5.9.8
+joblib==1.5.3

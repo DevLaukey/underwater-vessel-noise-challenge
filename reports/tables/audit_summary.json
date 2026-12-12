@@ -1,0 +1,55 @@
+{
+  "rows": 1715779,
+  "duplicate_site_recorder_t": 0,
+  "duplicate_site_t": 0,
+  "duplicate_full_band_vectors": 3252,
+  "inf_cells": 0,
+  "nan_cells_frac": 0.0,
+  "rows_all25_nan": 0,
+  "rows_partial_nan": 0,
+  "level_min": -156.5,
+  "level_max": 174.1999969482422,
+  "cells_le_0dB": 16335,
+  "dur_counts_top": {
+    "60.0": 1679545,
+    "58.0": 18125,
+    "2.0": 10696,
+    "31.0": 832,
+    "29.0": 832,
+    "55.0": 546,
+    "5.0": 473,
+    "49.0": 372
+  },
+  "frac_cells_on_0p1dB_grid": 1.0,
+  "test": {
+    "rows": 1500,
+    "nan_cell_frac": 0.03262222222222222,
+    "partial_nan_minutes": 0,
+    "missing_minutes_per_window": {
+      "0": 775,
+      "1": 717,
+      "2": 7,
+      "3": 1
+    },
+    "missing_by_minute_position": [
+      0.416,
+      0.002,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0007,
+      0.0007,
+      0.0,
+      0.0,
+      0.0,
+      0.0007,
+      0.0027,
+      0.0667
+    ],
+    "level_min": 29.3,
+    "level_max": 152.9,
+    "frac_on_0p1dB_grid": 1.0
+  }
+}

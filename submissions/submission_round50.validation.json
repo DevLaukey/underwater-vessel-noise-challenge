@@ -1,0 +1,20 @@
+{
+  "columns_exact": true,
+  "row_count": 1500,
+  "expected_rows": 1500,
+  "row_count_ok": true,
+  "ids_unique": true,
+  "ids_set_equal": true,
+  "row_order_matches_template": true,
+  "no_missing": true,
+  "finite": true,
+  "in_unit_interval": true,
+  "no_extra_index_column": true,
+  "share_added_vessel_min": 0.00018781,
+  "share_added_vessel_max": 0.93032817,
+  "share_added_vessel_mean": 0.16888538167333333,
+  "score_added_vessel_min": 0.0158138,
+  "score_added_vessel_max": 0.99624945,
+  "score_added_vessel_mean": 0.7777781530466666,
+  "all_passed": true
+}

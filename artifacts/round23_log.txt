@@ -1,0 +1,108 @@
+x6 test ready
+  x6 m19_sub 1200/6000
+  x6 m19_sub 1600/6000
+  x6 m19_sub 2000/6000
+  x6 m19_sub 2400/6000
+  x6 m19_sub 2800/6000
+  x6 m19_sub 3200/6000
+  x6 m19_sub 3600/6000
+  x6 m19_sub 4000/6000
+  x6 m19_sub 4400/6000
+  x6 m19_sub 4800/6000
+  x6 m19_sub 5200/6000
+  x6 m19_sub 5600/6000
+  x6 m19_sub 6000/6000
+  x6 m19_extra 400/12000
+  x6 m19_extra 800/12000
+  x6 m19_extra 1200/12000
+  x6 m19_extra 1600/12000
+  x6 m19_extra 2000/12000
+  x6 m19_extra 2400/12000
+  x6 m19_extra 2800/12000
+  x6 m19_extra 3200/12000
+  x6 m19_extra 3600/12000
+  x6 m19_extra 4000/12000
+  x6 m19_extra 4400/12000
+  x6 m19_extra 4800/12000
+  x6 m19_extra 5200/12000
+  x6 m19_extra 5600/12000
+  x6 m19_extra 6000/12000
+  x6 m19_extra 6400/12000
+  x6 m19_extra 6800/12000
+  x6 m19_extra 7200/12000
+  x6 m19_extra 7600/12000
+  x6 m19_extra 8000/12000
+  x6 m19_extra 8400/12000
+=== restart Fri Nov 27 21:06:57 EAST 2026 ===
+x6 test ready
+  x6 m19_extra 8800/12000
+  x6 m19_extra 9200/12000
+=== restart 28/11/2026  1:58:25.64 (detached) === 
+x6 test ready
+  x6 m19_extra 9600/12000
+  x6 m19_extra 10000/12000
+  x6 m19_extra 10400/12000
+  x6 m19_extra 10800/12000
+  x6 m19_extra 11200/12000
+  x6 m19_extra 11600/12000
+  x6 m19_extra 12000/12000
+x6 ready m19
+  x6 m19_alt_sub 400/6000
+  x6 m19_alt_sub 800/6000
+  x6 m19_alt_sub 1200/6000
+  x6 m19_alt_sub 1600/6000
+  x6 m19_alt_sub 2000/6000
+  x6 m19_alt_sub 2400/6000
+  x6 m19_alt_sub 2800/6000
+  x6 m19_alt_sub 3200/6000
+  x6 m19_alt_sub 3600/6000
+  x6 m19_alt_sub 4000/6000
+  x6 m19_alt_sub 4400/6000
+  x6 m19_alt_sub 4800/6000
+  x6 m19_alt_sub 5200/6000
+  x6 m19_alt_sub 5600/6000
+  x6 m19_alt_sub 6000/6000
+  x6 m19_alt_extra 400/12000
+  x6 m19_alt_extra 800/12000
+  x6 m19_alt_extra 1200/12000
+  x6 m19_alt_extra 1600/12000
+  x6 m19_alt_extra 2000/12000
+  x6 m19_alt_extra 2400/12000
+  x6 m19_alt_extra 2800/12000
+  x6 m19_alt_extra 3200/12000
+  x6 m19_alt_extra 3600/12000
+  x6 m19_alt_extra 4000/12000
+  x6 m19_alt_extra 4400/12000
+  x6 m19_alt_extra 4800/12000
+  x6 m19_alt_extra 5200/12000
+  x6 m19_alt_extra 5600/12000
+  x6 m19_alt_extra 6000/12000
+  x6 m19_alt_extra 6400/12000
+  x6 m19_alt_extra 6800/12000
+  x6 m19_alt_extra 7200/12000
+  x6 m19_alt_extra 7600/12000
+  x6 m19_alt_extra 8000/12000
+  x6 m19_alt_extra 8400/12000
+  x6 m19_alt_extra 8800/12000
+  x6 m19_alt_extra 9200/12000
+  x6 m19_alt_extra 9600/12000
+  x6 m19_alt_extra 10000/12000
+  x6 m19_alt_extra 10400/12000
+  x6 m19_alt_extra 10800/12000
+  x6 m19_alt_extra 11200/12000
+  x6 m19_alt_extra 11600/12000
+  x6 m19_alt_extra 12000/12000
+x6 ready m19_alt
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3+ev+x4+x5+x6 -> m19      rmse 0.0692 bias +0.0022
+r11+v3+ev+x4+x5+x6 -> m19_alt  rmse 0.0808 bias -0.0096
+validate_on            m19  m19_alt   worst
+fs                                         
+r11+v3+ev+x4+x5+x6  0.0692   0.0808  0.0808
+round23 {'m19': {'all_validated': {'n': 10000, 'round22': 0.07, 'round23': 0.0692}, 'x4_rows': {'n': 3565, 'round22': 0.0668, 'round23': 0.0644}}, 'm19_alt': {'all_validated': {'n': 10000, 'round22': 0.0824, 'round23': 0.0808}, 'x4_rows': {'n': 3611, 'round22': 0.0814, 'round23': 0.079}}}
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round23_x12000.csv True mean 0.138 corr round19 0.983 mean abs change 0.018
+corr round22_x12000 0.992 mean abs change 0.012

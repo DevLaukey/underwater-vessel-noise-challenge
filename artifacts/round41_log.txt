@@ -1,0 +1,6 @@
+=== start 07/12/2026 15:21:04.35 (detached) === 
+training windows 390000
+final w96e10x 10.7 min
+final w128e10 13.8 min
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round41.csv checks True mean 0.184 corr r39 0.9787 mean diff vs r39 -0.0054
+=== exit code 0 07/12/2026 15:45:54.98 === 

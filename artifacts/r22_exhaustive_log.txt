@@ -1,0 +1,37 @@
+{
+ "variant": "m19",
+ "n": 68,
+ "sec_per_event": 95.6,
+ "v": {
+  "n": 37,
+  "kind_correct": 0.919,
+  "exh_top1": 0.676,
+  "matcher_top1": 0.568,
+  "exh_top3": 0.73,
+  "matcher_top3": 0.622,
+  "exh_top10": 0.811,
+  "matcher_top10": 0.757,
+  "y<0.1": {
+   "n": 20,
+   "exh_top1": 0.55,
+   "exh_top10": 0.8,
+   "matcher_top10": 0.65
+  },
+  "y>=0.1": {
+   "n": 17,
+   "exh_top1": 0.824,
+   "exh_top10": 0.824,
+   "matcher_top10": 0.882
+  }
+ },
+ "d": {
+  "n": 31,
+  "kind_correct": 0.871,
+  "exh_top1": 0.903,
+  "matcher_top1": 0.806,
+  "exh_top3": 0.935,
+  "matcher_top3": 0.806,
+  "exh_top10": 1.0,
+  "matcher_top10": 0.903
+ }
+}

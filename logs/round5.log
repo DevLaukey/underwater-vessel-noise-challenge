@@ -1,0 +1,67 @@
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+R5_strong_nolevel: trained+predicted in 114s
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+R5_hms_all: trained+predicted in 896s
+R5_hms_nolevel: trained+predicted in 104s
+        candidate  shrink_lam  shrink_c  default  eval_bgshift  eval_bgshift_strongchan  strong_channel  envelope_only  low_snr  high_snr    p30    p90  eval_whole_clip  eval_hms   mean  worst
+R5_strong_nolevel         1.0       0.0   0.1195        0.1435                   0.1764          0.1586         0.1273   0.1057    0.1366 0.1068 0.1459           0.1009    0.1709 0.1356 0.1764
+       R5_hms_all         1.0       0.0   0.1245        0.1548                   0.1822          0.1591         0.1316   0.1115    0.1372 0.1097 0.1508           0.1058    0.1158 0.1348 0.1822
+   R5_hms_nolevel         1.0       0.0   0.1244        0.1548                   0.1830          0.1601         0.1332   0.1094    0.1424 0.1116 0.1524           0.1055    0.1166 0.1358 0.1830
+
+Best by worst case (any shrinkage):
+        candidate  shrink_lam  shrink_c  default  eval_bgshift  eval_bgshift_strongchan  strong_channel  envelope_only  low_snr  high_snr    p30    p90  eval_whole_clip  eval_hms   mean  worst
+R5_strong_nolevel         1.0       0.0   0.1195        0.1435                   0.1764          0.1586         0.1273   0.1057    0.1366 0.1068 0.1459           0.1009    0.1709 0.1356 0.1764
+R5_strong_nolevel         0.9       0.2   0.1232        0.1438                   0.1765          0.1614         0.1319   0.1035    0.1476 0.1097 0.1506           0.1038    0.1757 0.1389 0.1765
+R5_strong_nolevel         0.9       0.1   0.1235        0.1433                   0.1774          0.1629         0.1327   0.1010    0.1503 0.1084 0.1530           0.1031    0.1781 0.1394 0.1781
+       R5_hms_all         0.9       0.2   0.1276        0.1537                   0.1807          0.1611         0.1359   0.1090    0.1479 0.1124 0.1549           0.1084    0.1187 0.1373 0.1807
+R5_strong_nolevel         0.9       0.0   0.1245        0.1436                   0.1788          0.1651         0.1342   0.0995    0.1537 0.1080 0.1560           0.1034    0.1809 0.1407 0.1809
+       R5_hms_all         0.9       0.1   0.1277        0.1528                   0.1810          0.1624         0.1364   0.1063    0.1505 0.1109 0.1571           0.1076    0.1184 0.1374 0.1810
+       R5_hms_all         0.9       0.0   0.1285        0.1526                   0.1818          0.1642         0.1377   0.1045    0.1538 0.1103 0.1599           0.1078    0.1191 0.1382 0.1818
+   R5_hms_nolevel         0.9       0.2   0.1282        0.1543                   0.1820          0.1626         0.1382   0.1072    0.1536 0.1145 0.1572           0.1083    0.1200 0.1387 0.1820
+
+Constants:
+   candidate  shrink_lam  shrink_c  default  eval_bgshift  eval_bgshift_strongchan  strong_channel  envelope_only  low_snr  high_snr    p30    p90  eval_whole_clip  eval_hms   mean  worst
+constant_0.0         0.0       0.0   0.3938        0.3921                   0.3926          0.3940         0.3917   0.2019    0.5550 0.3051 0.5279           0.3958    0.3954 0.3950 0.5550
+constant_0.1         0.0       0.1   0.3494        0.3480                   0.3485          0.3499         0.3476   0.1827    0.4933 0.2779 0.4601           0.3514    0.3509 0.3509 0.4933
+constant_0.2         0.0       0.2   0.3303        0.3294                   0.3298          0.3311         0.3290   0.2144    0.4456 0.2854 0.4059           0.3321    0.3315 0.3331 0.4456
+constant_0.3         0.0       0.3   0.3407        0.3405                   0.3407          0.3419         0.3401   0.2803    0.4170 0.3250 0.3712           0.3422    0.3416 0.3437 0.4170
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+hms_mix all 165 0.9849
+hms_mix no_level 139 0.9819
+hms_mix no_level_shape 102 0.9708
+hms_mix only_level 26 0.8932
+hms_mix only_shape 37 0.9365
+hms_mix only_bandstat 75 0.9466
+hms_mix only_temporal 14 0.9225
+hms_mix only_physics 12 0.8889
+hms_mix only_meta 1 0.5585
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+bgaug_strong all 165 0.9817
+bgaug_strong no_level 139 0.9781
+bgaug_strong no_level_shape 102 0.9665
+bgaug_strong only_level 26 0.874
+bgaug_strong only_shape 37 0.9255
+bgaug_strong only_bandstat 75 0.9404
+bgaug_strong only_temporal 14 0.9176
+bgaug_strong only_physics 12 0.8844
+bgaug_strong only_meta 1 0.5532

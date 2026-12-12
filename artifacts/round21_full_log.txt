@@ -1,0 +1,12 @@
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3+ev+x4 -> m19      rmse 0.0722 bias +0.0030
+r11+v3+ev+x4 -> m19_alt  rmse 0.0838 bias -0.0094
+validate_on      m19  m19_alt   worst
+fs                                   
+r11+v3+ev+x4  0.0722   0.0838  0.0838
+round21 full {'m19': {'all_validated': {'n': 10000, 'round19': 0.0717, 'round21_full': 0.0722}, 'x4_rows': {'n': 1181, 'round19': 0.0792, 'round21_full': 0.076}}, 'm19_alt': {'all_validated': {'n': 10000, 'round19': 0.0846, 'round21_full': 0.0838}, 'x4_rows': {'n': 1241, 'round19': 0.0899, 'round21_full': 0.0871}}}
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round21.csv True mean 0.139 corr round19 0.991 mean abs change 0.013

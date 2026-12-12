@@ -1,0 +1,80 @@
+# ---- Challenge files: for use in the challenge only, do not redistribute ----
+/South_African_Real_Acoustics/
+/South_African_Real_Acoustics*.zip
+/Test*.csv
+/sample_submission.csv
+/SampleSubmission.csv
+/maritime_starter_notebook.ipynb
+
+# ---- External data: download again with data/external/vtuad/download.sh ----
+/data/interim/
+/data/external/vtuad/raw/*
+!/data/external/vtuad/raw/CITATION.cff
+!/data/external/vtuad/raw/*SHA256SUMS.txt
+!/data/external/vtuad/raw/license_evidence_v131.md
+/data/external/vtuad/wav/
+/data/external/vtuad/raw_containers/
+/data/external/vtuad_full/
+/data/external/hearmyship/raw/
+
+# ---- Artifacts: ignore everything except the final models, logs and launchers ----
+/artifacts/*
+!/artifacts/*_log.txt
+!/artifacts/*_run.bat
+!/artifacts/keep_awake.ps1
+!/artifacts/round27/
+/artifacts/round27/*
+!/artifacts/round27/presence_lgb.txt
+!/artifacts/round27/config.json
+!/artifacts/round43/
+/artifacts/round43/*
+!/artifacts/round43/lgb_L1_final.joblib
+!/artifacts/round45/
+!/artifacts/round48/
+!/artifacts/round50/
+!/artifacts/writeup/
+/artifacts/writeup/*
+!/artifacts/writeup/*_f16.pt
+/artifactsound25_log.txt
+
+# ---- Submissions: keep only the final candidates ----
+/submissions/*
+!/submissions/submission_round45.*
+!/submissions/submission_round48.*
+!/submissions/submission_round50.*
+
+# ---- Write-up: form answers and build files ----
+/writeup/form/
+/writeup/form_answers.txt
+/writeup/*.zip
+/writeup/*.log
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+credentials*.json
+.claude/settings.local.json
+
+# ---- Python, editors, operating system ----
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

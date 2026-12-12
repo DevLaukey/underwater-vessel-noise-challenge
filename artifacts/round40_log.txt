@@ -1,0 +1,62 @@
+=== start 07/12/2026 14:56:31.54 (detached) === 
+generated train sh_chan_hi (10000, 15, 25)
+generated train sh_chan_lo (10000, 15, 25)
+generated train sh_faint (10000, 15, 25)
+generated train sh_loud (10000, 15, 25)
+generated train sh_blocks (10000, 15, 25)
+generated train sh_bg (10000, 15, 25)
+generated train sh_dist (10000, 15, 25)
+generated train sh_present_lo (10000, 15, 25)
+generated train sh_a_present_hi (10000, 15, 25)
+arm B training windows 249600 of which c40_r 57600
+arm B w96e10x 6.7 min
+arm B w128e10 8.9 min
+generated holdout ho_chan_dist mean 0.217
+generated holdout ho_faint_bg mean 0.111
+generated holdout ho_loud_blocks mean 0.389
+generated holdout ho_dist_lo mean 0.116
+generated holdout ho_mid mean 0.235
+generated holdout ho_a_chan_hi mean 0.25
+scored c25_a
+scored c25_b
+scored sh_chan_hi
+scored sh_chan_lo
+scored sh_faint
+scored sh_loud
+scored sh_blocks
+scored sh_bg
+scored sh_dist
+scored sh_present_lo
+scored sh_a_present_hi
+scored ho_chan_dist
+scored ho_faint_bg
+scored ho_loud_blocks
+scored ho_dist_lo
+scored ho_mid
+scored ho_a_chan_hi
+candidate         A_cnn  A_fixed_0.8   B_cnn  B_fixed_0.8
+set                                                      
+c25_a            0.0966       0.0926  0.1039       0.0984
+c25_b            0.1101       0.1076  0.1128       0.1092
+ho_a_chan_hi     0.1267       0.1192  0.1350       0.1255
+ho_chan_dist     0.2138       0.2220  0.1872       0.1978
+ho_dist_lo       0.1254       0.1410  0.1124       0.1277
+ho_faint_bg      0.1117       0.1131  0.1060       0.1078
+ho_loud_blocks   0.1239       0.1202  0.1268       0.1214
+ho_mid           0.1502       0.1525  0.1440       0.1453
+sh_a_present_hi  0.1214       0.1144  0.1313       0.1220
+sh_bg            0.1162       0.1139  0.1189       0.1151
+sh_blocks        0.1141       0.1123  0.1151       0.1124
+sh_chan_hi       0.1464       0.1452  0.1434       0.1412
+sh_chan_lo       0.1039       0.1016  0.1086       0.1045
+sh_dist          0.1327       0.1409  0.1258       0.1325
+sh_faint         0.0961       0.0983  0.0914       0.0938
+sh_loud          0.1214       0.1169  0.1271       0.1204
+sh_present_lo    0.0984       0.1006  0.0951       0.0970
+indist_worst     0.1101       0.1076  0.1128       0.1092
+r38_mean         0.1167       0.1160  0.1174       0.1154
+r38_worst        0.1464       0.1452  0.1434       0.1412
+ho_mean          0.1420       0.1447  0.1352       0.1376
+ho_worst         0.2138       0.2220  0.1872       0.1978
+DECISION adopt B: True
+=== exit code 0 07/12/2026 15:18:48.97 === 

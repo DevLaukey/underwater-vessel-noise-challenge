@@ -1,0 +1,21 @@
+{
+ "variant": "m19",
+ "n": 240,
+ "fp_rate": 0.233,
+ "fp": {
+  "n": 56,
+  "true_d_beats_chosen": 0.268,
+  "true_d_beats_best_d": 0.536,
+  "med_log_ratio_best_d_over_true_d": 0.0,
+  "med_log_ratio_chosen_over_true_d": -0.008,
+  "med_snr_db": 0.4
+ },
+ "not_fp": {
+  "n": 184,
+  "true_d_beats_chosen": 0.25,
+  "true_d_beats_best_d": 0.25,
+  "med_log_ratio_best_d_over_true_d": -0.0,
+  "med_log_ratio_chosen_over_true_d": -0.0,
+  "med_snr_db": 3.4
+ }
+}

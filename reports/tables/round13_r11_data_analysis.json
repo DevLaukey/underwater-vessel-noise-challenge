@@ -1,0 +1,249 @@
+{
+ "r11|m11": {
+  "by_composition": {
+   "none": {
+    "n": 3965,
+    "rmse": 0.1029,
+    "bias": 0.0075,
+    "sse_share": 0.447
+   },
+   "vessel": {
+    "n": 2814,
+    "rmse": 0.1024,
+    "bias": 0.0112,
+    "sse_share": 0.314
+   },
+   "bg": {
+    "n": 2157,
+    "rmse": 0.0766,
+    "bias": 0.0041,
+    "sse_share": 0.135
+   },
+   "both": {
+    "n": 1064,
+    "rmse": 0.0959,
+    "bias": 0.0096,
+    "sse_share": 0.104
+   }
+  },
+  "by_true_share": {
+   "0-1e-09": {
+    "n": 4996,
+    "rmse": 0.0771,
+    "bias": 0.0359
+   },
+   "1e-09-0.1": {
+    "n": 2167,
+    "rmse": 0.0778,
+    "bias": 0.0231
+   },
+   "0.1-0.3": {
+    "n": 1317,
+    "rmse": 0.0876,
+    "bias": -0.0247
+   },
+   "0.3-0.6": {
+    "n": 1018,
+    "rmse": 0.1437,
+    "bias": -0.0618
+   },
+   "0.6-1.01": {
+    "n": 502,
+    "rmse": 0.1997,
+    "bias": -0.1066
+   }
+  }
+ },
+ "r11|m11_alt": {
+  "by_composition": {
+   "none": {
+    "n": 2980,
+    "rmse": 0.1418,
+    "bias": -0.02,
+    "sse_share": 0.41
+   },
+   "vessel": {
+    "n": 3780,
+    "rmse": 0.1114,
+    "bias": -0.0088,
+    "sse_share": 0.321
+   },
+   "bg": {
+    "n": 1772,
+    "rmse": 0.1098,
+    "bias": -0.0165,
+    "sse_share": 0.146
+   },
+   "both": {
+    "n": 1468,
+    "rmse": 0.1107,
+    "bias": -0.0156,
+    "sse_share": 0.123
+   }
+  },
+  "by_true_share": {
+   "0-1e-09": {
+    "n": 3018,
+    "rmse": 0.0861,
+    "bias": 0.0346
+   },
+   "1e-09-0.1": {
+    "n": 2143,
+    "rmse": 0.0926,
+    "bias": 0.0201
+   },
+   "0.1-0.3": {
+    "n": 1564,
+    "rmse": 0.1044,
+    "bias": -0.0179
+   },
+   "0.3-0.6": {
+    "n": 1489,
+    "rmse": 0.1504,
+    "bias": -0.0687
+   },
+   "0.6-1.01": {
+    "n": 1786,
+    "rmse": 0.1751,
+    "bias": -0.0906
+   }
+  }
+ },
+ "r11|m13": {
+  "by_composition": {
+   "none": {
+    "n": 4413,
+    "rmse": 0.1122,
+    "bias": 0.0163,
+    "sse_share": 0.481
+   },
+   "vessel": {
+    "n": 2604,
+    "rmse": 0.1209,
+    "bias": 0.0216,
+    "sse_share": 0.33
+   },
+   "bg": {
+    "n": 2051,
+    "rmse": 0.0764,
+    "bias": 0.0054,
+    "sse_share": 0.104
+   },
+   "both": {
+    "n": 932,
+    "rmse": 0.1034,
+    "bias": 0.009,
+    "sse_share": 0.086
+   }
+  },
+  "by_true_share": {
+   "0-1e-09": {
+    "n": 5017,
+    "rmse": 0.0937,
+    "bias": 0.0471
+   },
+   "1e-09-0.1": {
+    "n": 2254,
+    "rmse": 0.0841,
+    "bias": 0.0299
+   },
+   "0.1-0.3": {
+    "n": 1236,
+    "rmse": 0.0978,
+    "bias": -0.0257
+   },
+   "0.3-0.6": {
+    "n": 1018,
+    "rmse": 0.1589,
+    "bias": -0.0755
+   },
+   "0.6-1.01": {
+    "n": 475,
+    "rmse": 0.1948,
+    "bias": -0.1001
+   }
+  }
+ },
+ "r11|m13_alt": {
+  "by_composition": {
+   "none": {
+    "n": 3354,
+    "rmse": 0.1447,
+    "bias": -0.0173,
+    "sse_share": 0.46
+   },
+   "vessel": {
+    "n": 3591,
+    "rmse": 0.1153,
+    "bias": -0.0136,
+    "sse_share": 0.313
+   },
+   "bg": {
+    "n": 1706,
+    "rmse": 0.1016,
+    "bias": -0.0107,
+    "sse_share": 0.115
+   },
+   "both": {
+    "n": 1349,
+    "rmse": 0.1128,
+    "bias": -0.0178,
+    "sse_share": 0.112
+   }
+  },
+  "by_true_share": {
+   "0-1e-09": {
+    "n": 3017,
+    "rmse": 0.0871,
+    "bias": 0.0372
+   },
+   "1e-09-0.1": {
+    "n": 2117,
+    "rmse": 0.0942,
+    "bias": 0.0261
+   },
+   "0.1-0.3": {
+    "n": 1553,
+    "rmse": 0.1026,
+    "bias": -0.0235
+   },
+   "0.3-0.6": {
+    "n": 1479,
+    "rmse": 0.1506,
+    "bias": -0.0707
+   },
+   "0.6-1.01": {
+    "n": 1834,
+    "rmse": 0.1825,
+    "bias": -0.0956
+   }
+  }
+ },
+ "r11|top_features": {
+  "mt_share_vessel_loose": 0.2252,
+  "mt_share_vessel": 0.1531,
+  "mt_margin_top": 0.0989,
+  "shape_frac_low": 0.0444,
+  "shape_high_minus_low": 0.0298,
+  "shape_b16": 0.0232,
+  "mt_share_bg": 0.0226,
+  "temporal_absdiff_max": 0.0197,
+  "temporal_specstep_max": 0.019,
+  "temporal_comod_mean": 0.018,
+  "mt_rms_top": 0.0161,
+  "mt_share_all": 0.0142,
+  "temporal_std": 0.0139,
+  "shape_slope": 0.0131,
+  "shape_b24": 0.0131,
+  "shape_b14": 0.0114,
+  "physics_excess_p50": 0.0092,
+  "mt_min_rms_bg": 0.0075,
+  "mt_margin_2nd": 0.0073,
+  "temporal_max_minus_med": 0.0069,
+  "shape_frac_mid": 0.0069,
+  "temporal_comod_high": 0.0068,
+  "mt_min_rms_vessel": 0.0061,
+  "mt_n_vessel": 0.006,
+  "mt_snr_top": 0.0054
+ }
+}

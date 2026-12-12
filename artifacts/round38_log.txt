@@ -1,0 +1,43 @@
+=== start 05/12/2026 14:30:53.24 (detached) === 
+=== killed by reboot 14:36; restart ===
+=== start 05/12/2026 17:28:19.84 (detached) === 
+lgb fold 0 trained
+cnn w96e10x fold 0 trained
+cnn w128e10 fold 0 trained
+generated sh_chan_hi (4000, 15, 25) mean 0.234
+generated sh_chan_lo (4000, 15, 25) mean 0.232
+generated sh_faint (4000, 15, 25) mean 0.105
+generated sh_loud (4000, 15, 25) mean 0.364
+generated sh_blocks (4000, 15, 25) mean 0.244
+generated sh_bg (4000, 15, 25) mean 0.249
+generated sh_dist (4000, 15, 25) mean 0.236
+generated sh_present_lo (4000, 15, 25) mean 0.126
+generated sh_a_present_hi (4000, 15, 25) mean 0.365
+scored c25_a
+scored c25_b
+scored sh_chan_hi
+scored sh_chan_lo
+scored sh_faint
+scored sh_loud
+scored sh_blocks
+scored sh_bg
+scored sh_dist
+scored sh_present_lo
+scored sh_a_present_hi
+candidate        fixed_0.8     cnn  fixed_0.7  fixed_0.6  stacker  fixed_0.5     lgb
+set                                                                                 
+c25_a               0.0926  0.0966     0.0917     0.0915   0.0852     0.0921  0.1051
+c25_b               0.1076  0.1101     0.1087     0.1114   0.1104     0.1156  0.1525
+sh_a_present_hi     0.1144  0.1214     0.1122     0.1107   0.0958     0.1102  0.1208
+sh_bg               0.1139  0.1162     0.1152     0.1179   0.1198     0.1222  0.1595
+sh_blocks           0.1123  0.1141     0.1138     0.1168   0.1128     0.1212  0.1591
+sh_chan_hi          0.1452  0.1464     0.1467     0.1495   0.1607     0.1535  0.1892
+sh_chan_lo          0.1016  0.1039     0.1029     0.1057   0.1035     0.1100  0.1471
+sh_dist             0.1409  0.1327     0.1503     0.1623   0.1734     0.1766  0.2670
+sh_faint            0.0983  0.0961     0.1018     0.1068   0.1171     0.1131  0.1570
+sh_loud             0.1169  0.1214     0.1167     0.1180   0.1103     0.1206  0.1505
+sh_present_lo       0.1006  0.0984     0.1041     0.1090   0.1130     0.1151  0.1580
+shift_mean          0.1160  0.1167     0.1182     0.1219   0.1229     0.1269  0.1676
+shift_worst         0.1452  0.1464     0.1503     0.1623   0.1734     0.1766  0.2670
+indist_worst        0.1076  0.1101     0.1087     0.1114   0.1104     0.1156  0.1525
+=== exit code 0 05/12/2026 17:48:00.80 === 

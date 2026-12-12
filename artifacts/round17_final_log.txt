@@ -1,0 +1,12 @@
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:88: RuntimeWarning: Mean of empty slice
+  Ldb = cube - np.nanmean(cube, 2, keepdims=True)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:92: RuntimeWarning: invalid value encountered in divide
+  mh = np.where(obs, _db(np.nansum(E[:, :, HIGH], 2) / np.nansum(E[:, :, LOW], 2)), np.nan)
+C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\features\acoustic.py:123: RuntimeWarning: Mean of empty slice
+  sd = np.sqrt(np.nanmean(np.diff(cube, axis=1) ** 2, 2))
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round17.csv True mean 0.152 corr r16 0.989

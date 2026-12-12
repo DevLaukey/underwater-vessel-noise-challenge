@@ -1,0 +1,27 @@
+ready m13
+ready m13_alt
+r11      -> m11      rmse 0.0969 bias +0.0080
+r11      -> m11_alt  rmse 0.1209 bias -0.0145
+r11      -> m13      rmse 0.1075 bias +0.0148
+r11      -> m13_alt  rmse 0.1236 bias -0.0149
+validate_on     m11  m11_alt     m13  m13_alt   worst
+fs                                                   
+r11          0.0969   0.1209  0.1075   0.1236  0.1236
+r11      -> m11      rmse 0.0973 bias +0.0084
+r11      -> m11_alt  rmse 0.1218 bias -0.0151
+r11      -> m13      rmse 0.1060 bias +0.0117
+r11      -> m13_alt  rmse 0.1232 bias -0.0167
+validate_on     m11  m11_alt    m13  m13_alt   worst
+fs                                                  
+r11          0.0973   0.1218  0.106   0.1232  0.1232
+r11      -> m11      rmse 0.0952 bias +0.0104
+r11      -> m11_alt  rmse 0.1178 bias -0.0125
+r11      -> m13      rmse 0.1053 bias +0.0148
+r11      -> m13_alt  rmse 0.1204 bias -0.0137
+validate_on     m11  m11_alt     m13  m13_alt   worst
+fs                                                   
+r11          0.0952   0.1178  0.1053   0.1204  0.1204
+validate_on     m11  m11_alt     m13  m13_alt   worst
+all four     0.0952   0.1178  0.1053   0.1204  0.1204
+r13 data     0.0973   0.1218  0.1060   0.1232  0.1232
+r11 data     0.0969   0.1209  0.1075   0.1236  0.1236

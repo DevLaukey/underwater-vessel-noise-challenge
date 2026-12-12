@@ -1,0 +1,73 @@
+{
+ "variant": "m19",
+ "n": 480,
+ "cand": "clip",
+ "kc": 3,
+ "kcv": 10,
+ "kcb": 4,
+ "rmse_x4": 0.1019,
+ "rmse_label_oracle": 0.0635,
+ "by_cat": {
+  "absent_ok": {
+   "n": 180,
+   "frac": 0.375,
+   "rmse": 0.0,
+   "sse_share": 0.0,
+   "mean_y": 0.0,
+   "bias": 0.0,
+   "rmse_if_true_label": 0.0
+  },
+  "absent_fp": {
+   "n": 60,
+   "frac": 0.125,
+   "rmse": 0.2114,
+   "sse_share": 0.538,
+   "mean_y": 0.0,
+   "bias": 0.1531,
+   "rmse_if_true_label": 0.0
+  },
+  "missed": {
+   "n": 23,
+   "frac": 0.048,
+   "rmse": 0.0819,
+   "sse_share": 0.031,
+   "mean_y": 0.038,
+   "bias": -0.002,
+   "rmse_if_true_label": 0.0664
+  },
+  "clip_miss": {
+   "n": 54,
+   "frac": 0.113,
+   "rmse": 0.1417,
+   "sse_share": 0.218,
+   "mean_y": 0.093,
+   "bias": 0.0013,
+   "rmse_if_true_label": 0.1522
+  },
+  "label": {
+   "n": 57,
+   "frac": 0.119,
+   "rmse": 0.1282,
+   "sse_share": 0.188,
+   "mean_y": 0.236,
+   "bias": 0.021,
+   "rmse_if_true_label": 0.0897
+  },
+  "ok": {
+   "n": 106,
+   "frac": 0.221,
+   "rmse": 0.0344,
+   "sse_share": 0.025,
+   "mean_y": 0.244,
+   "bias": 0.0029,
+   "rmse_if_true_label": 0.0344
+  }
+ },
+ "true_clip_rank_in_cand_v": {
+  "<1": 0.583,
+  "<3": 0.637,
+  "<10": 0.679,
+  "<30": 0.733,
+  "anywhere": 0.75
+ }
+}

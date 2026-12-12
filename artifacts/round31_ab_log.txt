@@ -1,0 +1,26 @@
+=== start 30/11/2026 16:47:56.50 === 
+w16e10s1 trained
+w32e10s0 trained
+{
+ "w16e10s0|alone|c25_a": 0.1115,
+ "w16e10s0|blend|c25_a": 0.1001,
+ "w16e10s0|alone|c25_b": 0.1431,
+ "w16e10s0|blend|c25_b": 0.1368,
+ "w16e10s1|alone|c25_a": 0.1103,
+ "w16e10s1|blend|c25_a": 0.0994,
+ "w16e10s1|alone|c25_b": 0.1422,
+ "w16e10s1|blend|c25_b": 0.137,
+ "w32e10s0|alone|c25_a": 0.1139,
+ "w32e10s0|blend|c25_a": 0.0996,
+ "w32e10s0|alone|c25_b": 0.1347,
+ "w32e10s0|blend|c25_b": 0.1281,
+ "ens2_w16|alone|c25_a": 0.105,
+ "ens2_w16|blend|c25_a": 0.0982,
+ "ens2_w16|alone|c25_b": 0.1361,
+ "ens2_w16|blend|c25_b": 0.1352,
+ "ens3|alone|c25_a": 0.1039,
+ "ens3|blend|c25_a": 0.0975,
+ "ens3|alone|c25_b": 0.1297,
+ "ens3|blend|c25_b": 0.1314
+}
+=== exit code 0 30/11/2026 17:19:01.60 === 

@@ -1,0 +1,70 @@
+{
+ "variant": "m19",
+ "n": 480,
+ "kc": 3,
+ "rmse_x4": 0.1137,
+ "rmse_label_oracle": 0.0604,
+ "by_cat": {
+  "absent_ok": {
+   "n": 186,
+   "frac": 0.388,
+   "rmse": 0.0,
+   "sse_share": 0.0,
+   "mean_y": 0.0,
+   "bias": 0.0,
+   "rmse_if_true_label": 0.0
+  },
+  "absent_fp": {
+   "n": 54,
+   "frac": 0.113,
+   "rmse": 0.2584,
+   "sse_share": 0.581,
+   "mean_y": 0.0,
+   "bias": 0.1847,
+   "rmse_if_true_label": 0.0
+  },
+  "missed": {
+   "n": 23,
+   "frac": 0.048,
+   "rmse": 0.0647,
+   "sse_share": 0.016,
+   "mean_y": 0.038,
+   "bias": -0.0164,
+   "rmse_if_true_label": 0.0664
+  },
+  "clip_miss": {
+   "n": 74,
+   "frac": 0.154,
+   "rmse": 0.1501,
+   "sse_share": 0.268,
+   "mean_y": 0.096,
+   "bias": 0.0044,
+   "rmse_if_true_label": 0.1276
+  },
+  "label": {
+   "n": 43,
+   "frac": 0.09,
+   "rmse": 0.1281,
+   "sse_share": 0.114,
+   "mean_y": 0.272,
+   "bias": 0.0251,
+   "rmse_if_true_label": 0.0849
+  },
+  "ok": {
+   "n": 100,
+   "frac": 0.208,
+   "rmse": 0.0369,
+   "sse_share": 0.022,
+   "mean_y": 0.255,
+   "bias": 0.0039,
+   "rmse_if_true_label": 0.0369
+  }
+ },
+ "true_clip_rank_in_cand_v": {
+  "<1": 0.596,
+  "<3": 0.596,
+  "<10": 0.596,
+  "<30": 0.596,
+  "anywhere": 0.596
+ }
+}

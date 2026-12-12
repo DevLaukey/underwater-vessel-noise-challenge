@@ -1,0 +1,6 @@
+{
+ "device": "cuda",
+ "params": 859746,
+ "seconds_1500_windows": 0.34280896186828613,
+ "peak_rss_gb": 6.537928704
+}

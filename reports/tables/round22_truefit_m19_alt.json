@@ -1,0 +1,10 @@
+{
+ "variant": "m19_alt",
+ "n": 120,
+ "true_cost_lower": 0.425,
+ "med_log10_true_over_chosen": 0.0,
+ "rmse_x4": 0.124,
+ "rmse_true_template": 0.0626,
+ "rmse_true_template_loud": 0.0755,
+ "rmse_x4_loud": 0.1463
+}

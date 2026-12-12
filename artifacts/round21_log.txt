@@ -1,0 +1,68 @@
+x4 ready m19
+  x4 m19_alt_6000 400/6000
+  x4 m19_alt_6000 800/6000
+  x4 m19_alt_6000 1200/6000
+  x4 m19_alt_6000 1600/6000
+  x4 m19_alt_6000 2000/6000
+  x4 m19_alt_6000 2400/6000
+  x4 m19_alt_6000 2800/6000
+  x4 m19_alt_6000 3200/6000
+  x4 m19_alt_6000 3600/6000
+  x4 m19_alt_6000 4000/6000
+  x4 m19_alt_6000 4400/6000
+  x4 m19_alt_6000 4800/6000
+  x4 m19_alt_6000 5200/6000
+  x4 m19_alt_6000 5600/6000
+  x4 m19_alt_6000 6000/6000
+x4 ready m19_alt
+  x4 test 400/1500
+  x4 test 800/1500
+  x4 test 1200/1500
+  x4 test 1500/1500
+x4 test ready
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3+ev -> m19      rmse 0.0882 bias -0.0058
+r11+v3+ev -> m19_alt  rmse 0.0979 bias -0.0174
+r11+v3+ev+x4 -> m19      rmse 0.0793 bias -0.0064
+r11+v3+ev+x4 -> m19_alt  rmse 0.0908 bias -0.0159
+validate_on      m19  m19_alt   worst
+fs                                   
+r11+v3+ev     0.0882   0.0979  0.0979
+r11+v3+ev+x4  0.0793   0.0908  0.0908
+round21 {'r11+v3+ev': {'m19': 0.0882, 'm19_alt': 0.0979, 'worst': 0.0979}, 'r11+v3+ev+x4': {'m19': 0.0793, 'm19_alt': 0.0908, 'worst': 0.0908}}
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 176, in <module>
+    {"data": data, "ab": ab, "final": final}[s]()
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 140, in final
+    dat = {v: round12.load(v, SETS[v]) for v in SETS}
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 140, in <dictcomp>
+    dat = {v: round12.load(v, SETS[v]) for v in SETS}
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 111, in load
+    keep, F, MF, D = (_take(o, idx, n) for o in (keep, F, MF, D))
+    ^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 111, in <genexpr>
+    keep, F, MF, D = (_take(o, idx, n) for o in (keep, F, MF, D))
+                      ^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 99, in _take
+    return {k: _take(v, idx, n) for k, v in obj.items()}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 99, in <dictcomp>
+    return {k: _take(v, idx, n) for k, v in obj.items()}
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\src\models\round21.py", line 95, in _take
+    return obj[idx]
+           ~~~^^^^^
+IndexError: index 6000 is out of bounds for axis 0 with size 6000

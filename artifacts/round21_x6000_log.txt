@@ -1,0 +1,44 @@
+  x4 m19_extra 400/6000
+  x4 m19_extra 800/6000
+  x4 m19_extra 1200/6000
+  x4 m19_extra 1600/6000
+  x4 m19_extra 2000/6000
+  x4 m19_extra 2400/6000
+  x4 m19_extra 2800/6000
+  x4 m19_extra 3200/6000
+  x4 m19_extra 3600/6000
+  x4 m19_extra 4000/6000
+  x4 m19_extra 4400/6000
+  x4 m19_extra 4800/6000
+  x4 m19_extra 5200/6000
+  x4 m19_extra 5600/6000
+  x4 m19_extra 6000/6000
+x4 extra ready m19 6000
+  x4 m19_alt_extra 400/6000
+  x4 m19_alt_extra 800/6000
+  x4 m19_alt_extra 1200/6000
+  x4 m19_alt_extra 1600/6000
+  x4 m19_alt_extra 2000/6000
+  x4 m19_alt_extra 2400/6000
+  x4 m19_alt_extra 2800/6000
+  x4 m19_alt_extra 3200/6000
+  x4 m19_alt_extra 3600/6000
+  x4 m19_alt_extra 4000/6000
+  x4 m19_alt_extra 4400/6000
+  x4 m19_alt_extra 4800/6000
+  x4 m19_alt_extra 5200/6000
+  x4 m19_alt_extra 5600/6000
+  x4 m19_alt_extra 6000/6000
+x4 extra ready m19_alt 6000
+event models for site fold 0 done
+event models for site fold 1 done
+event models for site fold 2 done
+event models for site fold 3 done
+event models for site fold 4 done
+r11+v3+ev+x4 -> m19      rmse 0.0707 bias +0.0026
+r11+v3+ev+x4 -> m19_alt  rmse 0.0830 bias -0.0095
+validate_on      m19  m19_alt  worst
+fs                                  
+r11+v3+ev+x4  0.0707    0.083  0.083
+round21 full {'m19': {'n_x4_train_rows': 12000, 'all_validated': {'n': 10000, 'round19': 0.0717, 'round21_full': 0.0707}, 'x4_rows': {'n': 2392, 'round19': 0.0772, 'round21_full': 0.0709}}, 'm19_alt': {'n_x4_train_rows': 12000, 'all_validated': {'n': 10000, 'round19': 0.0846, 'round21_full': 0.083}, 'x4_rows': {'n': 2434, 'round19': 0.0826, 'round21_full': 0.0765}}}
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round21_x6000.csv True mean 0.138 corr round19 0.988 mean abs change 0.015

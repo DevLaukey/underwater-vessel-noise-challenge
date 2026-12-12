@@ -1,0 +1,10 @@
+{
+ "variant": "m19",
+ "n": 120,
+ "true_cost_lower": 0.467,
+ "med_log10_true_over_chosen": 0.0,
+ "rmse_x4": 0.1,
+ "rmse_true_template": 0.0673,
+ "rmse_true_template_loud": 0.0631,
+ "rmse_x4_loud": 0.1107
+}

@@ -1,0 +1,23 @@
+=== start 04/12/2026 16:20:10.12 (detached) === 
+'.venv-gpuScriptspython' is not recognized as an internal or external command,
+operable program or batch file.
+=== exit code 9009 04/12/2026 16:20:10.15 === 
+=== start 04/12/2026 16:24:07.07 (detached) === 
+fold 1 w96e10x 6.0 min
+fold 1 w128e10 7.7 min
+fold 2 w96e10x 5.5 min
+fold 2 w128e10 7.2 min
+fold 3 w96e10x 5.5 min
+fold 3 w128e10 7.3 min
+fold 4 w96e10x 5.5 min
+fold 4 w128e10 7.3 min
+candidate  c25_a  c25_b  worst
+  stacker 0.0835 0.1139 0.1139
+fixed_0.7 0.1005 0.1184 0.1184
+fixed_0.8 0.1037 0.1188 0.1188
+fixed_0.6 0.0979 0.1195 0.1195
+fixed_0.5 0.0961 0.1221 0.1221
+final w96e10x
+final w128e10
+written C:\Users\hp\Documents\projects\data-science\Underwater Vessel Noise Challenge\submissions\submission_round37.csv candidate stacker checks True mean 0.223 corr r35 0.966
+=== exit code 0 04/12/2026 17:43:43.16 === 
